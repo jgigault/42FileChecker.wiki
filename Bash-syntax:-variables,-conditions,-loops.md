@@ -38,4 +38,4 @@ To get the content of a variable, use the special character `$` followed by its 
     MY_VAR="42FileChecker"
     echo "The name of the script is $MY_VAR"
 
-These commands display the value of the variable on stdout. We call it a **substitution** because Bash is replacing the sequence $MY_VAR by its value.
+These commands display the value of the variable on stdout. We call it a **substitution** because Bash is replacing the sequence $MY_VAR by the pointed value "42FileChecker".
