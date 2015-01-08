@@ -13,4 +13,4 @@ To invoke the script, you can type `sh scriptname` or make it executable with a 
     [shell prompt]$ chmod 755 scriptname
     [shell prompt]$ ./scriptname
 
-Now you are able to create a pseudo-program in bash by writing your commands into this file.
+Bash has a lot of builtin functions and enables you to write some real applications with variables, conditions, functions... You first need to learn a bit of its syntax ;-)
