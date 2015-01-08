@@ -8,7 +8,8 @@ Let's introduce to 42FileChecker bash script...
 * Builtin commands
 * Tools: Grep, Awk, Sed, Cat
 * 42FileChecker: auto-update (git tool)
-* 42FileChecker: makefile tests
-* 42FileChecker: forbidden functions tests
+* 42FileChecker: static var test
+* 42FileChecker: makefile test
+* 42FileChecker: forbidden functions test
 * 42FileChecker: leaks test
 * 42FileChecker: speed test
