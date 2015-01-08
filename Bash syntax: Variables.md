@@ -1,5 +1,7 @@
 The syntax of the variables in Bash programming language is flexible. Unlike many other programming languages, **variables are untyped**. That means that if you do not explicitly declare its type, the content of a variable can be arbitrarily a numeric value or a character string depending on how you use it.
 
+***
+
 #### 1. Declaration
 
 Declare a variable by simply typing its name immediatly followed by the operator `=`:
@@ -32,6 +34,8 @@ If you want a variable to be typed, use the builtin command **declare** and its 
     declare -f MY_VAR                 # Function
 
 Now we have declared a variable named MY_VAR and filled its content. This variable is only available in the environment of the current script. That means that when the script is terminated, its assigned value is destroyed. In order to export a variable outside of the environment of the script, we can use the following option `declare -x MY_VAR`.
+
+***
 
 #### 2. Substitution
 
