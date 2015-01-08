@@ -16,7 +16,7 @@ Fill its content by happening a value immediatly after the operator:
 These commands are similars. They fill the variable with a sequence of characters. 
 For greater clarity, we commonly do not use (double) quotes when we want the variable to contain a numeric value, as in the first case.
 
-Beware about spaces when declaring variables. The following commands will result in error:
+Beware about spaces! The following commands will result in error:
 
     MY_VAR = Something                # No spaces around the operator
     MY_VAR=Something else             # Enclose character strings by quotes or double quotes
