@@ -37,7 +37,7 @@ Now we have declared a variable named MY_VAR and filled its content. This variab
 
 #### substitution
 
-To manipulate an assigned value, use the special character `$` followed by the variable name:
+To manipulate an assigned value of a variable, use the special character `$` followed by the variable name:
 
     MY_VAR="42FileChecker"
     echo "The name of the script is $MY_VAR"
