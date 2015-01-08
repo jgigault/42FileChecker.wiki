@@ -6,5 +6,9 @@ Let's introduce to 42FileChecker bash script...
 * [What is a bash script](https://github.com/jgigault/42FileChecker/wiki/What-is-a-Bash-script)
 * Syntax: variables, conditions, functions
 * Builtin commands
-* Tools:
-** Grep
+* Tools: Grep, Awk, Sed, Cat
+* 42FileChecker: auto-update (git tool)
+* 42FileChecker: makefile tests
+* 42FileChecker: forbidden functions tests
+* 42FileChecker: leaks test
+* 42FileChecker: speed test
