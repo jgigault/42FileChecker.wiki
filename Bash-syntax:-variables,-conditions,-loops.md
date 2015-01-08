@@ -4,7 +4,7 @@ The syntax of the bash variables is flexible. Unlike many other programming lang
 
 #### declaration
 
-Set a variable by simply typing its name immediatly followed by the operator `=`:
+Declare a variable by simply typing its name immediatly followed by the operator `=`:
 
     MY_VAR=
 
@@ -42,4 +42,4 @@ To manipulate an assigned value of a variable, use the special character `$` fol
     MY_VAR="42FileChecker"
     echo "The name of the script is $MY_VAR"
 
-These commands display the value of the variable on stdout. We call it a **substitution** because Bash is replacing the sequence $MY_VAR by the pointed value "42FileChecker".
+These commands display the value of the variable on stdout. We call it a **substitution** because Bash replaces the sequence $MY_VAR by the pointed value "42FileChecker" before executing the command line.
