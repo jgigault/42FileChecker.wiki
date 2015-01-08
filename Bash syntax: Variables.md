@@ -63,6 +63,6 @@ You can use a set of **special symbols** to make some special substitutions:
 
     declare -a MY_ARRAY='(val1 val2 val3)'
     MY_VAR="MY_ARRAY"
-    echo "${!MY_VAR[@]}"
+    echo "${!MY_VAR[@]}"     # returns "val3"
 
 The symbols **[** and **]** specify that we are looking for an array substitution. The symbol **@** means that we are looking for the last element of this array. Finally **!** indicates that we want to call an array referenced by a name stored in the variable $MY_VAR.
