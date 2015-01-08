@@ -1,0 +1,1 @@
+[Back to Home Page](https://github.com/jgigault/42FileChecker/wiki)
