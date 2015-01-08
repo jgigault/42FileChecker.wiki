@@ -1,4 +1,3 @@
-[Back to Home Page](https://github.com/jgigault/42FileChecker/wiki)
 * [What is Bash](https://github.com/jgigault/42FileChecker/wiki/What-is-Bash)
 * [What is a bash script](https://github.com/jgigault/42FileChecker/wiki/What-is-a-Bash-script)
 * Bash syntax: variables, conditions, functions
