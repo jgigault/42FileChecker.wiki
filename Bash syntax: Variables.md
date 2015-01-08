@@ -57,7 +57,7 @@ You can use a set of **special symbols** to make some special substitutions:
     MY_SECOND_VAR="MY_VAR"
     
     ${#MY_VAR}               # String length --> returns 13
-    ${!MY_SECOND_VAR}        # Substitute by named referenced --> returns "42FileChecker"
+    ${!MY_SECOND_VAR}        # Substitute by referenced name --> returns "42FileChecker"
 
 42FileChecker often use this kind of substitution, especially with array typed variables:
 
