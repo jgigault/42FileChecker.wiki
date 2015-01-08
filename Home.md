@@ -3,4 +3,5 @@
 Let's introduce to 42FileChecker bash script...
 
 * [What is Bash](https://github.com/jgigault/42FileChecker/wiki/What-is-Bash)
-* [Your first bash script](https://github.com/jgigault/42FileChecker/wiki/What-is-a-Bash-script)
+* [What is a bash script](https://github.com/jgigault/42FileChecker/wiki/What-is-a-Bash-script)
+* Syntax: variables, conditions, functions
