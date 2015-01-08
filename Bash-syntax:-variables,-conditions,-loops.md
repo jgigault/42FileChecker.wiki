@@ -42,7 +42,7 @@ To manipulate an assigned value of a variable, use the special character `$` fol
     MY_VAR="42FileChecker"
     echo "The name of the script is $MY_VAR"
 
-These commands display the value of the variable on stdout. We call it a **substitution** because Bash replaces the sequence $MY_VAR by the pointed value "42FileChecker" before executing the command line.
+These commands display the value of the variable on stdout. We call it a **substitution** (or expansion) because Bash replaces the sequence $MY_VAR by the pointed value "42FileChecker" before executing the command line.
 
 Depending on the context, it is sometimes necessary to use a less ambiguous syntax as you can see in the following example:
 
@@ -51,3 +51,18 @@ Depending on the context, it is sometimes necessary to use a less ambiguous synt
 
 Second line with braces **{** and **}** is safer because it differenciates the variable $MY_VAR and a possible other existing variable named $MY_VAR_rocks.
 
+You can use a set of **special symbols** to make some special substitutions:
+
+    MY_VAR="42FileChecker"
+    MY_SECOND_VAR="MY_VAR"
+    
+    ${#MY_VAR}               # String length --> returns 13
+    ${!MY_SECOND_VAR}        # Substitute by named referenced --> returns "42FileChecker"
+
+42FileChecker often use this kind of substitutions, especially with array typed variables:
+
+    declare -a MY_ARRAY='(val1 val2 val3)'
+    MY_VAR="MY_ARRAY"
+    echo "${!MY_VAR[@]}"
+
+The symbols **[** and **]** specify that we are looking for an array substitution. The symbol **@** means that we are looking for the last element of this array. Finally **!** indicates that we want to call an array referenced by a name stored in the variable $MY_VAR.
