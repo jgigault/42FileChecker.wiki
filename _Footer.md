@@ -1,6 +1,8 @@
 * [What is Bash](https://github.com/jgigault/42FileChecker/wiki/What-is-Bash)
 * [What is a bash script](https://github.com/jgigault/42FileChecker/wiki/What-is-a-Bash-script)
-* Bash syntax: variables, conditions, functions
+* [Bash syntax: Variables](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Variables)
+* Bash syntax: Conditions
+* Bash syntax: Functions
 * Bash builtin commands
 * Bash tools: Grep, Awk, Sed, Cat
 * 42FileChecker: auto-update (git tool)
