@@ -43,3 +43,11 @@ To manipulate an assigned value of a variable, use the special character `$` fol
     echo "The name of the script is $MY_VAR"
 
 These commands display the value of the variable on stdout. We call it a **substitution** because Bash replaces the sequence $MY_VAR by the pointed value "42FileChecker" before executing the command line.
+
+Depending on the context, it is sometimes necessary to use a less ambiguous syntax as you can see in the following example:
+
+    echo "script_name_$MY_VAR_rocks"
+    echo "script_name_${MY_VAR}_rocks"
+
+Second line with braces **{** and **}** is safer because it differenciates the variable $MY_VAR and a possible other existing variable named $MY_VAR_rocks.
+
