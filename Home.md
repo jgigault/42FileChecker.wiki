@@ -1,3 +1,1 @@
-# 42FileChecker Manual
-
 Let's introduce to 42FileChecker bash script...
