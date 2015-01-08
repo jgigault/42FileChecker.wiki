@@ -10,5 +10,5 @@ The first line of a script should always tell the shell which program should int
 In our case, the script should be interpreted by **/bin/bash** and say Hello if it is invoked.
 To invoke a script, you can type `sh scriptname` or make it executable with a `chmod`:
 
-    e3r12p6$ chmod 755 scriptname
-    e3r12p6$ ./scriptname
+    [shell prompt]$ chmod 755 scriptname
+    [shell prompt]$ ./scriptname
