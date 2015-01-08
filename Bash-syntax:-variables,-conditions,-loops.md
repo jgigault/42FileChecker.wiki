@@ -20,4 +20,4 @@ Beware about spaces! The following commands will result in error:
 
     MY_VAR = Something                # No spaces around the operator
     MY_VAR=Something else             # Enclose character strings by quotes or double quotes
-    MY_VAR="Quotes are "lifes""       # Protect special characters by adding a backslash like `\"`
+    MY_VAR="Quotes are "lifes""       # Protect special characters by adding a backslash like \"
