@@ -59,7 +59,7 @@ You can use a set of **special symbols** to make some special substitutions:
     ${#MY_VAR}               # String length --> returns 13
     ${!MY_SECOND_VAR}        # Substitute by named referenced --> returns "42FileChecker"
 
-42FileChecker often use this kind of substitutions, especially with array typed variables:
+42FileChecker often use this kind of substitution, especially with array typed variables:
 
     declare -a MY_ARRAY='(val1 val2 val3)'
     MY_VAR="MY_ARRAY"
