@@ -1,6 +1,6 @@
 ### Variables
 
-The syntax of the bash variables is flexible. Unlike many other programming languages, **variables are untyped**. That means that if you don't explicitly declare its type, the content of a variable is arbitrarily a numeric value or a character string.
+The syntax of the bash variables is flexible. Unlike many other programming languages, **variables are untyped**. That means that if you do not explicitly declare its type, the content of a variable can be arbitrarily a numeric value or a character string depending on how you use it.
 
 #### 1. Declaration
 
@@ -65,4 +65,4 @@ You can use a set of **special symbols** to make some special substitutions:
     MY_VAR="MY_ARRAY[1]"
     echo "${!MY_VAR}"        # returns "val2"
 
-MY_ARRAY is an array filled with 3 elements. MY_VAR store a reference to the second element of the array MY_ARRAY. Finally, the symbol **!** indicates that we want to display a substitution of the reference $MY_VAR which is equivalent to $MY_ARRAY[1].
+MY_ARRAY is an array filled with 3 elements. MY_VAR store a reference to the second element of the array MY_ARRAY. Finally, the symbol **!** indicates that we want to display a substitution of the reference $MY_VAR that is equivalent to $MY_ARRAY[1].
