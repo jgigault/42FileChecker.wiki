@@ -65,4 +65,4 @@ You can use a set of **special symbols** to make some special substitutions:
     MY_VAR="MY_ARRAY[1]"
     echo "${!MY_VAR}"        # returns "val2"
 
-MY_ARRAY is an array filled with 3 elements. MY_VAR store the reference to the second element of the array MY_ARRAY. Finally, the symbol **!** indicates that we want to display a substitution of the reference $MY_VAR which is equivalent to $MY_ARRAY[1].
+MY_ARRAY is an array filled with 3 elements. MY_VAR store a reference to the second element of the array MY_ARRAY. Finally, the symbol **!** indicates that we want to display a substitution of the reference $MY_VAR which is equivalent to $MY_ARRAY[1].
