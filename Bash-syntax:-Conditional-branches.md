@@ -40,6 +40,8 @@ Arithmetic comparisons can also be performed with a more familiar way (as in C l
     let "$EXAM_RATE >= 75"
     (( "$EXAM_RATE" >= 75 ))
 
+***
+
 #### 1. If-then-else
 
 The `if-then-else` construct require a conditional expression. If the result of the expression is true, the commands that follow the `then` are executed. Otherwise the script execution continues in the optional `else` block or, if it does not exist, continues after the keyword `fi` which ends the `if-then-else` construct:
