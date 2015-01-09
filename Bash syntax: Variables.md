@@ -16,7 +16,7 @@ Fill its content by happening a value immediatly after the operator:
     MY_VAR='Forty two'
 
 These commands are similars. They assign a sequence of characters to the variable.
-For greater clarity, we commonly do not use (double) quotes when we want the variable to contain a numeric value, as in the first case.
+For greater clarity, we commonly do not use quotes or double-quotes when we want the variable to contain a numeric value, as in the first case.
 
 Beware about spaces when declaring variables! 
 The following commands will result in error:
