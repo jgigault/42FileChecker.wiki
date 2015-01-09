@@ -8,7 +8,7 @@ A conditional expression si similar to an Yes-no question in real life, it has t
 
 You can use, as a conditional expression, every commands that return an **exit status** that can be interpreted as a boolean. 
 
-For example: In C programming language, the exit status is the value returned by the function `main()`. If we omit the standart output of a C program, like the project `ft_ls` made at 42 school, we can use its exit status as a conditionnal expression because it should return `0` when its execution is successful, and a non-zero value when an error occurs.
+For example: In C programming language, the exit status is the value returned by the function `main()`. If we omit the standard and error outputs of a C program, like the project `ft_ls` made at 42 school, we can use its exit status as a conditionnal expression because it should return `0` when its execution is successful, and a non-zero value when an error occurs.
 
     ./ft_ls -Rl / &>/dev/null   # '&/dev/null' suppress outputs (standard and error)
                                 # returns 0 if success -> true
