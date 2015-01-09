@@ -15,7 +15,7 @@ For example: In C programming language, the exit status is the value returned by
                                 # returns non-zero     -> false
 
 In bash scripts, the builtin command `test` is commonly used in conditional expressions. It enables you
-to make comparison expressions and file tests as:
+to make comparison expressions and file tests like:
 
     test -f "filename"          # true if the file exists
     test -d "dirname"           # true if the directory exists
