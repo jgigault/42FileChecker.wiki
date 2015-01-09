@@ -4,7 +4,7 @@ Sometimes you want a command to be executed or not...
 
 #### 1. Conditional expressions
 
-A conditional expression si similar to an Yes-no question in real life, it has to return a boolean value (true or false). In bash programming language the value of true is `0` (means `success`) and false is a non-zero value.
+A conditional expression si similar to an Yes-no question in the real life, it should to return a boolean value (true or false). In bash programming language the value of true is `0` (means `success`) and false is a non-zero value.
 
 You can use, as a conditional expression, every commands that return an **exit status** that can be interpreted as a boolean. 
 
