@@ -70,7 +70,7 @@ You can also use the keyword `elif` when a single conditional expression does no
 
 Rather than creating a long sequence of `if` and `elif` when you want a single value to be compared with several patterns, use the `case-in` statement whose closing tag is `esac`: 
 
-    case "$FUNCTION_NAME" in
+    case "$PROJECT_NAME" in
         "libft")     echo "This is the libft project"         ;;
         "ft_ls")     echo "This is the ft_ls project"         ;;
         "ft_printf") echo "This is the ft_printf project"     ;;
