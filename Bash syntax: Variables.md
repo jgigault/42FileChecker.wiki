@@ -27,8 +27,8 @@ The following commands will result in error:
 
 If you want a variable to be typed, use the builtin command **declare** and its options:
 
-    declare -i MY_VAR                 # Integer value
-    declare -r MY_VAR                 # Read-only value
+    declare -i MY_VAR                 # Numeric
+    declare -r MY_VAR                 # Read-only
     declare -i -r MY_VAR              # Read-only integer value
     declare -a MY_VAR                 # Array
     declare -f MY_VAR                 # Function
