@@ -12,4 +12,4 @@ To invoke the script, you can type `sh scriptname` or - in a better way - make i
     [shell prompt]$ ./scriptname
 
 Add your commands one at a line and call external programs as you do in the shell.
-Bash has a lot of builtin functions and enables you to write some real applications with variables, conditions, loops, functions... You first need to learn a bit of its syntax ;-)
+Bash has a lot of builtin functions and enables you to write some real applications with variables, conditions, loops, functions...
