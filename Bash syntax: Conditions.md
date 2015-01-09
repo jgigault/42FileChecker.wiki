@@ -77,4 +77,4 @@ Rather than creating a long sequence of `if` and `elif` when you want a single v
         *)           echo "This is not a 42 school's project" ;;
     esac
 
-The value surrounded by the keywords `case` and `in` is compared with each pattern. If a pattern matches, the commands following the keyword `)` are executed until `;;` is encountered. Then the program execution continues after the keyword `esac`. The symbol `*` is a wildcard that matches with all sequence of characters, even an empty string, allowing you to set a default statement if any pattern matched.
+The value surrounded by the keywords `case` and `in` is compared with each pattern. If a pattern matches, the commands following the keyword `)` are executed until `;;` is encountered. Then the program execution continues after the keyword `esac`. The symbol `*` is a wildcard that matches with all sequence of characters, even an empty string, allowing you to set a default statement when any pattern does match.
