@@ -46,7 +46,7 @@ Arithmetic comparisons can also be performed with a more familiar way (as in C l
 
 The `if-then-else` construct require a conditional expression. If the result of the expression is true, the commands that follow the `then` are executed. Otherwise the script execution continues in the optional `else` block or, if it does not exist, continues after the keyword `fi` which ends the `if-then-else` construct:
 
-    if (( $MY_EXAM_GRADE >= 75 ))
+    if (( "$MY_EXAM_GRADE" >= 75 ))
     then
         echo "I validated my exam"
     else
