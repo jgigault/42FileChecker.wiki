@@ -1,0 +1,55 @@
+Sometimes you want a command to be executed or not...
+
+***
+
+#### 1. Conditional expressions
+
+A conditional expression si similar to an Yes-no question in real life, it has to return a boolean value (true or false). In bash programming language the value of true is `0` (means `success`) and false is a non-zero value.
+
+You can use, as a conditional expression, every commands that return an **exit status** that can be interpreted as a boolean. 
+
+For example: In C programming language, the exit status is the value returned by the function `main()`. If we omit the standart output of a C program, like the project `ft_ls` made at 42 school, we can use its exit status as a conditionnal expression because it should return `0` when its execution is successful, and a non-zero value when an error occurs.
+
+    ./ft_ls -Rl / &>/dev/null   # '&/dev/null' suppress outputs (standard and error)
+                                # returns 0 if success -> true
+                                # returns non-zero     -> false
+
+In bash scripts, the builtin command `test` is commonly used in conditional expressions. It enables you
+to make comparison expressions and file tests as:
+
+    test -f "filename"          # true if the file exists
+    test -d "dirname"           # true if the directory exists
+    test -n "$MY_VAR"           # true if the value of MY_VAR is not null
+    test "$MY_VAR" == "Yes"     # true if the value of MY_VAR is equal to "Yes"
+    test "$MY_VAR" -eq 1        # true if the arithmetic value of MY_VAR is equal to 1
+    test "$EXAM_RATE" -ge 75    # true if the arithmetic value of EXAM_RATE is greater than or equal to 75
+
+Use the alias `[` of the builtin command `test` for a simpler code (Newer versions of Bash require the closing tag `]`). These are the equivalents of the preceding commands:
+
+    [ -f "filename" ]
+    [ -d "dirname" ]
+    [ -n "$MY_VAR" ]
+    [ "$MY_VAR" == "Yes" ]
+    [ "$MY_VAR" -eq 1 ]
+    [ "$EXAM_RATE" -ge 75 ]
+
+Arithmetic comparisons can also be performed with a more familiar way (like in C language) thanks to the builtin command `let` or its equivalent `((...))` construct. Both following commands are similar with `[ "$EXAM_RATE" -ge 75 ]`:
+
+    let "$EXAM_RATE >= 75"
+    (( "$EXAM_RATE" >= 75 ))
+
+#### 1. If-then-else
+
+The `if-then-else` construct require a conditional expression. If the result of the expression is true, the commands that follow the `then` are executed. Otherwise the script execution continues in the optional `else` block or, if it does not exist, continues after the keyword `fi` which ends the `if-then-else` construct:
+
+    if (( $MY_EXAM_GRADE >= 75 ))
+    then
+        echo "I validated my exam"
+    else
+        echo "I did not validate my exam"
+    fi
+
+
+
+...
+[in progress]
