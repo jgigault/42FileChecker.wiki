@@ -53,7 +53,28 @@ The `if-then-else` construct require a conditional expression. If the result of 
         echo "I did not validate my exam"
     fi
 
+You can also use the keyword `elif` when a single conditional expression does not handle all the possibilities you want:
 
+    if (( "$MY_EXAM_GRADE" < 75 ))
+    then
+        echo "I did not validate my exam"
+    elif (( "$MY_EXAM_GRADE" <= 100 ))
+        echo "I validated my exam"
+    else
+        echo "I validated my exam with additional bonus"
+    fi
 
-...
-[in progress]
+***
+
+#### 3. Case-in
+
+Rather than creating a long sequence of `if` and `elif` when you want a single value to be compared with several patterns, use the `case-in` statement whose closing tag is `esac`: 
+
+    case "$FUNCTION_NAME" in
+        "libft")     echo "This is the libft project"         ;;
+        "ft_ls")     echo "This is the ft_ls project"         ;;
+        "ft_printf") echo "This is the ft_printf project"     ;;
+        *)           echo "This is not a 42 school's project" ;;
+    esac
+
+The value surrounded by the keywords `case` and `in` is compared with each pattern. If a pattern matches, the commands following the keyword `)` are executed until `;;` is encountered. Then the program execution continues after the keyword `esac`. The symbol `*` is a wildcard that matches with all sequence of characters, even an empty string.
