@@ -33,8 +33,10 @@ Use the alias `[` of the builtin command `test` for a simpler code (Newer versio
     [ "$MY_VAR" -eq 1 ]
     [ "$EXAM_RATE" -ge 75 ]
 
-Arithmetic comparisons can also be performed with a more familiar way (as in C language) thanks to the builtin command `let` or its equivalent `((...))` construct. Both of the following commands are similar with `[ "$EXAM_RATE" -ge 75 ]`:
+Arithmetic comparisons can also be performed with a more familiar way (as in C language) thanks to the builtin command `let` or its equivalent `((...))` construct. These following commands are similar:
 
+    test "$EXAM_RATE" -ge 75
+    [ "$EXAM_RATE" -ge 75 ]
     let "$EXAM_RATE >= 75"
     (( "$EXAM_RATE" >= 75 ))
 
