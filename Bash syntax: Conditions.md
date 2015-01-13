@@ -44,7 +44,7 @@ Arithmetic comparisons can also be performed with a more familiar syntax (as in 
 
 #### 2. If-then-else
 
-The `if-then-else` construct require a conditional expression. If the result of the expression is true, the commands that follow the `then` are executed. Otherwise the script execution continues in the optional `else` block or, if it does not exist, continues after the keyword `fi` which ends the `if-then-else` construct:
+The `if-then-else` construct requires a conditional expression. If the result of the expression is true, the commands that follow the `then` are executed. Otherwise the script execution continues in the optional `else` block or, if it does not exist, continues after the keyword `fi` which ends the `if-then-else` construct:
 
     if (( "$MY_EXAM_GRADE" >= 75 ))
     then
