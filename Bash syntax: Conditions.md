@@ -53,7 +53,7 @@ The `if-then-else` construct requires a conditional expression. If the result of
         echo "I did not validate my exam"
     fi
 
-You can also use the keyword `elif` when a single conditional expression does not handle all the possibilities you want:
+You can also use the keyword `elif` followed by a conditional expression when a single conditional expression does not handle all the possibilities you want:
 
     if (( "$MY_EXAM_GRADE" < 75 ))
     then
