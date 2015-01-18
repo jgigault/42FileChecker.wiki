@@ -26,19 +26,19 @@ Beware about spaces when declaring variables!
 The following commands will result in error:
 
 ```shell
-MY_VAR = Something                # No spaces around the operator
-MY_VAR=Something else             # Enclose character strings by quotes or double quotes
-MY_VAR="Quotes are "life""        # Protect special characters by adding a backslash like \"
+MY_VAR = Something          # No spaces around the operator
+MY_VAR=Something else       # Enclose character strings by quotes or double quotes
+MY_VAR="Quotes are "life""  # Protect special characters by adding a backslash like \"
 ```
 
 If you want a variable to be typed, use the builtin command **declare** and its options:
 
 ```shell
-declare -i MY_VAR                 # Integer
-declare -r MY_VAR                 # Read-only
-declare -i -r MY_VAR              # Read-only integer
-declare -a MY_VAR                 # Array
-declare -f MY_VAR                 # Function
+declare -i MY_VAR           # Integer
+declare -r MY_VAR           # Read-only
+declare -i -r MY_VAR        # Read-only integer
+declare -a MY_VAR           # Array
+declare -f MY_VAR           # Function
 ```
 
 Now we have declared a variable named MY_VAR and filled its content. This variable is only available in the environment of the current script. That means that when the script is terminated, its assigned value is destroyed. In order to export a variable outside of the environment of the script, we can use the following option `declare -x MY_VAR`.
