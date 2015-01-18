@@ -114,7 +114,7 @@ shift 12
 echo "$1"    # displays the 14th argument
 ```
 
-A list of **special paramaters** as `@`, `*` and `#` can help you managing the positional parameters. The paramater `#` contains the count number of arguments and the paramaters `@` and `*` expand the entire list of arguments, with a little difference as you can see in the following example:
+A list of **special paramaters** as `@`, `*` and `#` can help you managing the positional parameters. The paramater `#` contains the count number of arguments and the paramaters `@` and `*` expand the entire list of arguments, with a little difference as you can see in the following sequence:
 
 ```shell
 echo "You called me with $# argument(s) wich are displayed bellow:"
