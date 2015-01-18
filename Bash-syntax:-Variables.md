@@ -99,19 +99,19 @@ MY_ARRAY is an array filled with 3 elements. MY_VAR store a reference to the sec
 A shell script or a shell function shall be invoked with a list of arguments. We call it the **positional parameters** which are similar to the pointer to strings 'argv' in a C program. A positional parameter is like a variable whose name is a number other than 0. Calling your script with the command `./my_script "arg1" "arg2"` will declare two positional parameters `1` and `2` with the assigned value "arg1" and "arg2":
 
 ```shell
-echo "$1"                # displays the first argument --> "arg1"
-echo "$2"                # displays the second argument --> "arg2"
-echo "${14}"             # add braces if the number contains more than one digit
+echo "$1"    # displays the first argument --> "arg1"
+echo "$2"    # displays the second argument --> "arg2"
+echo "${14}" # add braces if the number contains more than one digit
 ```
 
 You can shift positional parameters with the command `shift`, as well the following command lines are similar to the preceding:
 
 ```shell
-echo "$1"                # displays the first argument
+echo "$1"    # displays the first argument
 shift 1
-echo "$1"                # displays the second argument
+echo "$1"    # displays the second argument
 shift 12
-echo "$1"                # displays the 14th argument
+echo "$1"    # displays the 14th argument
 ```
 
 A list of **special paramaters** as `@`, `*` and `#` can help you managing the positional parameters. The paramater `#` contains the count number of arguments and the paramaters `@` and `*` expand the entire list of arguments, with a little difference as you can see in the following example:
