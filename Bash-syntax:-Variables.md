@@ -58,13 +58,32 @@ You can use a set of **special symbols** to make some special substitutions:
     MY_VAR="42FileChecker"
     MY_SECOND_VAR="MY_VAR"
     
-    ${#MY_VAR}               # String length --> returns 13
-    ${!MY_SECOND_VAR}        # Substitute by referenced name --> returns "42FileChecker"
+    ${#MY_VAR}               # string length --> returns 13
+    ${MY_VAR:2:4}            # offset and length, returns 4 chars starting at 2 --> returns "File"
+    ${!MY_SECOND_VAR}        # substitute by referenced name --> returns "42FileChecker"
+    
+    declare -a MY_ARRAY=(val1 val2 val3)
+    
+    ${MY_ARRAY[@]}           # values of the array --> returns "val1 val2 val3"
+    ${!MY_ARRAY[@]}          # indexes of the array --> returns "0 1 2"
 
-42FileChecker often use this kind of substitution, especially with array typed variables:
+42FileChecker often use the substitution by referenced name, especially with array typed variables:
 
     declare -a MY_ARRAY=(val1 val2 val3)
+    
     MY_VAR="MY_ARRAY[1]"
-    echo "${!MY_VAR}"        # returns "val2"
+    echo "${!MY_VAR}"        # displays "val2"
 
 MY_ARRAY is an array filled with 3 elements. MY_VAR store a reference to the second element of the array MY_ARRAY. Finally, the symbol **!** indicates that we want to display a substitution of the reference $MY_VAR that is equivalent to $MY_ARRAY[1].
+
+***
+
+#### 3. Positional and special parameters
+
+A shell script or a shell function can be invoked with a list of arguments. We call it the **positional parameters** which are similar to the pointer to strings 'argv' in a C program. A positional parameter is like a variable whose name is a number other than 0. Get its value by substitution:
+
+    echo "$1"                # displays the first argument
+    echo "$2"                # displays the second argument
+    echo "${14}"             # add braces if the number contains more than one digit
+
+Calling your script with the command `./my_script "arg1" "arg2"` will declare two positional parameters `1` and `2` whose assigned value are "arg1" and "arg2".
