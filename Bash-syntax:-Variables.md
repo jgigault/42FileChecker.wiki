@@ -127,6 +127,9 @@ echo "ARRAY1 now contained $# fields"
 echo "ARRAY2 now contained 1 single field"
 ```
 
-Some other special parameters are used in 42FileChecker:
+The special parameter `!` is often used in 42FileChecker, it contains the decimal process ID of the most recent background command executed by the script itself:
 
 ```shell
+./ft_ls -Rl / &   # this command is sent to background with the symbol '&'
+echo "PID: $!"
+```
