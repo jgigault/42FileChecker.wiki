@@ -28,7 +28,7 @@ The following commands will result in error:
 ```shell
 MY_VAR = Something          # No spaces around the operator
 MY_VAR=Something else       # Enclose character strings by quotes or double quotes
-MY_VAR="Quotes are "life""  # Protect special characters by adding a backslash like \"
+MY_VAR="Quotes are "life""  # Protect double quotes by adding a backslash like \"
 ```
 
 If you want a variable to be typed, use the builtin command **declare** and its options:
