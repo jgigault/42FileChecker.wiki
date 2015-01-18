@@ -131,5 +131,5 @@ The special parameter `!` is often used in 42FileChecker, it contains the decima
 
 ```shell
 ./ft_ls -Rl / &   # this command is sent to background with the symbol '&'
-echo "PID: $!"
+echo "PID of the last background command: $!"
 ```
