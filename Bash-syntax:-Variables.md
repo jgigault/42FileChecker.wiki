@@ -90,7 +90,7 @@ MY_VAR="MY_ARRAY[1]"
 echo "${!MY_VAR}"        # displays "val2"
 ```
 
-MY_ARRAY is an array filled with 3 elements. MY_VAR store a reference to the second element of the array MY_ARRAY. Finally, the symbol **!** indicates that we want to display a substitution of the reference $MY_VAR that is equivalent to $MY_ARRAY[1].
+MY_ARRAY is an array filled with 3 elements. MY_VAR stores a reference to the second element of the array MY_ARRAY. Finally, the symbol **!** indicates that we want to display a substitution of the reference $MY_VAR that is equivalent to $MY_ARRAY[1].
 
 ***
 
@@ -126,3 +126,7 @@ declare -a ARRAY2=("$*") # expands the arguments in a single field
 echo "ARRAY1 now contained $# fields"
 echo "ARRAY2 now contained 1 single field"
 ```
+
+Some other special parameters are used in 42FileChecker:
+
+```shell
