@@ -12,6 +12,6 @@ To invoke the script, you can type `sh scriptname` or - in a better way - make i
     [shell prompt]$ ./scriptname
 
 Add your commands one at a line in the script file and call external programs as you do in the shell.
-Bash has a lot of builtin functions too and enables you to write some real applications with variables, conditions, loops, functions...
+Bash has a lot of builtin functions and enables you to write some real applications with variables, conditions, loops, functions...
 
-Info: 42FileChecker does not support the recommanded way to execute a bash script by making it executable with a `chmod` because any change made on a file of the project will automatically display a warning message at launch to tell the user that the local version differs with the remote one.
+Info: **42FileChecker does not support** the recommended way to execute a bash script by making it executable with a `chmod` because any change made on a file of the project will automatically display a warning message at launch to tell the user that the local version differs with the remote one.
