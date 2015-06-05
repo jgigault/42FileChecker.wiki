@@ -13,7 +13,7 @@ function display_center
 }
 ```
 
-Calling the function `display_center` will cause the code between the two embraces `{ ... }` to be executed. As in C programming, functions may return a value by using the keyword `ret`. When `ret` is encountered, the execution of the function is stopped and the immediate value after `ret` is returned:
+Calling the function `display_center` will cause the code between the two embraces `{ ... }` to be executed. As a C program, functions may return a numeric value by using the keyword `ret`. When `ret` is encountered, the execution of the function is stopped and the immediate value after `ret` is returned:
 
 ```bash
 function return_zero
@@ -23,3 +23,13 @@ function return_zero
     # Lines of code NEVER executed
 }
 ```
+
+***
+
+#### 2. Local and global variables
+
+***
+
+#### 3. Arguments of a function
+
+In Bash programming, the arguments of a function are not explicitly declared. As you read it in the chapter "Bash syntax: Variables", the arguments of a script or a function are called **positional parameters**. They are listed and named like this: `$1`, `$2`, `$3`...
