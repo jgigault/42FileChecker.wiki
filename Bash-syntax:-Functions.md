@@ -67,3 +67,25 @@ display_text "This is the first argument"
 ```
 
 `$0` is not a positional parameter, it always contains the name of the script that is currently executed.
+
+***
+
+#### 4. Passing an array as argument
+
+```bash
+declare -a MY_ARRAY=("First item" "Second item" "Third item")
+function display_array
+{
+    OLD_IFS=$IFS
+    IFS=''
+    local ref="$1[*]"
+    local -a MY_LOCAL_ARRAY=(${!ref})
+    IFS=$OLD_IFS
+
+    echo $MY_LOCAL_ARRAY[0]
+    echo $MY_LOCAL_ARRAY[1]
+    echo $MY_LOCAL_ARRAY[2]
+}
+
+display_array MY_ARRAY
+```
