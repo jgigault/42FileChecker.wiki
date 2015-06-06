@@ -4,7 +4,7 @@ Functions enable you to structure your code, to increase readability and to avoi
 
 #### 1. Syntax of a function
 
-Declare a function by using the keyword `function` followed by a name. In this example, we will create a function for displaying text in the middle of a line in a terminal, so we call it `display_center`:
+Declare a function by using the keyword `function` followed by a name. In this example, we will create a function for displaying text in the middle of a line in a terminal, we call it `display_center`:
 
 ```bash
 function display_center
