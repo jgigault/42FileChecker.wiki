@@ -17,13 +17,13 @@ name_of_function
 
 To simply call the function, put its name at the beginning of a command line. It will cause the code between the two embraces `{ ... }` to be executed. 
 
-As a C program, functions may return a numeric value called **exit status** by using the keyword `ret`. When `ret` is encountered, the execution of the function is stopped and the immediate value after `ret` is returned:
+As a C program, functions may return a numeric value called **exit status** by using the keyword `return`. When `return` is encountered, the execution of the function is stopped and the immediate value after `return` is returned:
 
 ```bash
 function return_one
 {
     # Lines of code executed
-    ret 1
+    return 1
     # Lines of code NEVER executed
 }
 
