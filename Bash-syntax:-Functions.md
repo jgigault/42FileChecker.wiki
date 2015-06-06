@@ -11,17 +11,24 @@ function name_of_function
 {
     # Lines of code here
 }
+
+name_of_function
 ```
 
-Calling the function `name_of_function` will cause the code between the two embraces `{ ... }` to be executed. As a C program, functions may return a numeric value by using the keyword `ret`. When `ret` is encountered, the execution of the function is stopped and the immediate value after `ret` is returned:
+To simply call the function, put its name at the beginning of a command line. It will cause the code between the two embraces `{ ... }` to be executed. 
+
+As a C program, functions may return a numeric value called **exit status** by using the keyword `ret`. When `ret` is encountered, the execution of the function is stopped and the immediate value after `ret` is returned:
 
 ```bash
-function return_zero
+function return_one
 {
     # Lines of code executed
-    ret 0
+    ret 1
     # Lines of code NEVER executed
 }
+
+return_one         # Call the function
+echo $?            # Print the exit status of the last command
 ```
 
 ***
