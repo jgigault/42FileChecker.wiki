@@ -35,6 +35,8 @@ echo $?            # Print the exit status of the last command
 
 #### 2. Local and global variables
 
+When you declare a variable, wherever in a script and even in a function, its reference is globally accessible. To specify a variable to be local only, use the keyword `local`:
+
 ```bash
 GLOBAL_VAR="Hello"
 function display_global_and_local
@@ -43,8 +45,8 @@ function display_global_and_local
     echo "${GLOBAL_VAR} ${LOCAL_VAR}"
 }
 
-display_global_and_local
-echo "${GLOBAL_VAR} ${LOCAL_VAR}"
+display_global_and_local            # Print "Hello World"
+echo "${GLOBAL_VAR} ${LOCAL_VAR}"   # Print "Hello "
 ```
 
 ***
@@ -53,7 +55,7 @@ echo "${GLOBAL_VAR} ${LOCAL_VAR}"
 
 In Bash programming, the arguments of a function are not explicitly declared. As you read it in the chapter "Bash syntax: Variables", the arguments of a script or a function are called **positional parameters**. They are listed and named like this: `$1`, `$2`, `$3`...
 
-Passing a list of arguments to our function `display_center` will cause the positional parameters to be declared:
+Passing a list of arguments to a function `display_text` will cause the positional parameters to be declared:
 
 ```bash
 function display_text
