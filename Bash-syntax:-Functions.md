@@ -12,7 +12,7 @@ function name_of_function
     # Lines of code here
 }
 
-name_of_function        # Call the function
+name_of_function   # Call the function
 ```
 
 To simply call the function, put its name at the beginning of a command line. It will cause the code between the two embraces `{ ... }` to be executed. 
