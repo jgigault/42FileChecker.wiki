@@ -72,9 +72,7 @@ display_text "This is the first argument"
 
 #### 4. Passing an array as argument
 
-Arguments can only be text like in C programming and the array `**argv`. The tip consists in passing the name of the array as an argument, declaring a local one and filling it by using a substitution by referenced name.
-
-
+Arguments can only be text like in C programming and the array `**argv`. The tip consists in passing only the name of the array as an argument, declaring a local one and filling it by using a substitution by referenced name.
 
 ```bash
 declare -a MY_ARRAY=("First item" "Second item" "Third item")
@@ -91,5 +89,63 @@ function display_array
     echo $MY_LOCAL_ARRAY[2]
 }
 
-display_array MY_ARRAY
+display_array MY_ARRAY                    # Call the function with the name of the array
 ```
+
+Firstly, declare a temporary variable `ref` that will contain the name of the array to expand. Assigning the value `$1` will cause the variable `ref` to contain the first argument:
+
+```bash
+local ref="$1"
+echo ${ref}            # Print "MY_ARRAY"
+```
+
+Then, add the symbol `!` to tell the Shell that we want to print the values of the array rather than its name:
+
+```bash
+local ref="$1"
+echo ${ref}            # Print "MY_ARRAY"
+echo ${!ref}           # Print the first value of MY_ARRAY: "First item"
+```
+
+As you can see, `$(!ref)` becomes an equivalent to `$(MY_ARRAY)`, that is also equivalent to `$(MY_ARRAY[0])` (The first value of the array). Adding the symbols `[*]` tells the Shell that we are looking for all the values of the array:
+
+```bash
+local ref="$1[*]"
+echo ${ref}            # Print "MY_ARRAY[*]"
+echo ${!ref}           # Print all the values of MY_ARRAY: "First item Second item Third item"
+```
+
+Now we can assign the values in a local array for a simplier use:
+
+```bash
+local ref="$1[*]"
+local -a MY_LOCAL_ARRAY=(${!ref})  # Declare an array and fill it with the values
+
+echo $MY_LOCAL_ARRAY[0]            # Print the 1st value: "First" 
+echo $MY_LOCAL_ARRAY[1]            # Print the 2nd value: "item"
+echo $MY_LOCAL_ARRAY[2]            # Print the 3rd value: "Second"
+```
+
+Damn! We got a new array `MY_LOCAL_ARRAY` that contains 6 items instead of 3! The Shell expanded the array `MY_ARRAY` word by word each in a row. 
+
+To resolve the problem, we need to understand how the symbols `[*]` are interpreted: The Shell is looking for the first character contained in the global variable `IFS` (Internal Field Separator) and does split the content of the array with it, without taking care about the structure of the array. Default value of `IFS` is `<space><tabulation><newline>` so that the array is expanded like this:
+
+```bash
+local -a MY_LOCAL_ARRAY=("First" "item" "Second" "item" "Third" "item")
+```
+
+Remove the value of `IFS` to save the structure of the array as following: 
+
+```bash
+OLD_IFS=$IFS                       # Save the current value of IFS
+IFS=''                             # Remove the value of IFS
+local ref="$1[*]"
+local -a MY_LOCAL_ARRAY=(${!ref})
+IFS=$OLD_IFS                       # Restore the old value of IFS
+
+echo $MY_LOCAL_ARRAY[0]            # Print the 1st value: "First item" 
+echo $MY_LOCAL_ARRAY[1]            # Print the 2nd value: "Second item"
+echo $MY_LOCAL_ARRAY[2]            # Print the 3rd value: "Thirs item"
+```
+
+`MY_LOCAL_ARRAY` now contains the same values as MY_ARRAY :-)
