@@ -59,6 +59,7 @@ function display_menu
     fi
 
     # If not, call display_menu one more time
+    echo "-> INVALID SELECTION"
     display_menu
 }
 
