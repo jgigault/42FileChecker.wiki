@@ -134,7 +134,7 @@ To resolve the problem, we need to understand how the symbols `[*]` are interpre
 local -a MY_LOCAL_ARRAY=("First" "item" "Second" "item" "Third" "item")
 ```
 
-Remove the value of `IFS` to save the structure of the array as following: 
+Remove the value of `IFS` before expanding the array to save its structure, as following: 
 
 ```bash
 OLD_IFS=$IFS                       # Save the current value of IFS
