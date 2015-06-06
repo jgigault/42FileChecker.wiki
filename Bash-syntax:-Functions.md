@@ -72,6 +72,10 @@ display_text "This is the first argument"
 
 #### 4. Passing an array as argument
 
+Arguments can only be text like in C programming and the array `**argv`. The tip consists in passing the name of the array as an argument, declaring a local one and filling it by using a substitution by referenced name.
+
+
+
 ```bash
 declare -a MY_ARRAY=("First item" "Second item" "Third item")
 function display_array
@@ -79,7 +83,7 @@ function display_array
     OLD_IFS=$IFS
     IFS=''
     local ref="$1[*]"
-    local -a MY_LOCAL_ARRAY=(${!ref})
+    local -a MY_LOCAL_ARRAY=(${!ref})     # Expand the array with the reference
     IFS=$OLD_IFS
 
     echo $MY_LOCAL_ARRAY[0]
