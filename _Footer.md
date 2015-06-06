@@ -6,7 +6,7 @@
 * Bash builtin commands
 * Bash tools: Grep, Awk, Sed, Cat
 * 42FileChecker: auto-update (git tool)
-* 42FileChecker: display menu
+* [42FileChecker: display menu](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-menu)
 * 42FileChecker: display spinner
 * 42FileChecker: static var test
 * 42FileChecker: makefile test
