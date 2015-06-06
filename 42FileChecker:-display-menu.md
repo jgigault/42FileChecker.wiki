@@ -7,19 +7,19 @@ We are going to create a 3 items menu so that the user will be asked to type a n
 ```bash
 function do_libft
 {
-    echo "You selected LIBFT"
+    echo "-> You selected LIBFT"
     display_menu
 }
 
 function do_libftasm
 {
-    echo "You selected LIBFTASM"
+    echo "-> You selected LIBFTASM"
     display_menu
 }
 
 function do_exit
 {
-    echo "Exit the script"
+    echo "-> Exit the script"
     exit
 }
 
@@ -28,9 +28,18 @@ function display_menu
 {
     # Declare an array containing the actions to do
     local -a MY_ACTIONS
-    MY_ACTIONS[0]="do_libft"
-    MY_ACTIONS[1]="do_libftasm"
-    MY_ACTIONS[2]="do_exit"
+    MY_ACTIONS[1]="do_libft"
+    MY_ACTIONS[2]="do_libftasm"
+    MY_ACTIONS[3]="do_exit"
+
+    # Display items
+    local -i I=1
+    echo "#########################"
+    while [ $I -le ${#MY_ACTIONS[@]} ]
+    do
+        echo "$I) ${MY_ACTIONS[$I]}"
+        (( I += 1 ))
+    done
 
     # Read keyboard silently, one character at a time, and save value in $SELECTION
     local SELECTION
@@ -38,10 +47,10 @@ function display_menu
 
     # Convert the ascii value of $SELECTION into a numeric index
     local ORD_VALUE=$(LC_CTYPE=C printf '%d' "'$SELECTION")
-    (( ORD_VALUE -= 49 ))
+    (( ORD_VALUE -= 48 ))
 
     # Check if the index is valid
-    if [ $ORD_VALUE -ge 0 -a $ORD_VALUE -lt ${#MY_ACTIONS[@]} ]
+    if [ $ORD_VALUE -gt 0 -a $ORD_VALUE -le ${#MY_ACTIONS[@]} ]
     then
         # If yes, evaluate the action and exit the function
         eval ${MY_ACTIONS[${ORD_VALUE}]}
