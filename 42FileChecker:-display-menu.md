@@ -41,7 +41,8 @@ function display_menu
         (( I += 1 ))
     done
 
-    # Read keyboard silently, one character at a time, and save value in $SELECTION
+    # Read keyboard silently, one character at a time, 
+    # and save the value in $SELECTION
     local SELECTION
     read -s -n1 SELECTION
 
