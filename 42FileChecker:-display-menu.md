@@ -25,25 +25,35 @@ function do_exit
     exit
 }
 
+# Function that displays the menu
 function display_menu
 {
+    # Declare an array containing the actions to do
     local -a MY_ACTIONS
     MY_ACTIONS[0]="do_libft"
     MY_ACTIONS[1]="do_libftasm"
     MY_ACTIONS[2]="do_exit"
 
+    # Read keyboard silently, one character at a time, and save value in $SELECTION
     local SELECTION
     read -s -n1 SELECTION
 
+    # Convert the ascii value of $SELECTION into a numeric index
     local ORD_VALUE=$(LC_CTYPE=C printf '%d' "'$SELECTION")
     (( ORD_VALUE -= 49 ))
-    if [ ! -z ${MY_ACTIONS[${ORD_VALUE}]} ]
+
+    # Check if the index is valid
+    if [ $ORD_VALUE -ge 0 -a $ORD_VALUE -lt ${#MY_ACTIONS[@]} ]
     then
+        # If yes, evaluate the action and exit the function
         eval ${MY_ACTIONS[${ORD_VALUE}]}
-    else
-        display_menu
+        return
     fi
+
+    # If not, call display_menu one more time
+    display_menu
 }
 
+# Call the menu
 display_menu
 ```
