@@ -4,8 +4,7 @@ Display an interactive menu in your Bash scripts like 42FileChecker does.
 
 1. Prepare the items
 
-We are going to create a 3 items menu so that the user will be asked to type a number between 1 and 3. The idea is to read the sandard input from the keyboard with the function `read`, to check if an action has been defined in an array called `MY_ACTIONS` and finally execute the action with the  
-Declare an array that contains the actions to do when a number is typed:
+We are going to create a 3 items menu so that the user will be asked to type a number between 1 and 3. The idea is to read the sandard input from the keyboard with the function `read`, to check if an action has been defined in an array called `MY_ACTIONS` and finally to execute the action with the command `eval`:
 
 ```bash
 function do_libft
