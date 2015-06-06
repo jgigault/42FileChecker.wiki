@@ -53,7 +53,7 @@ echo "${GLOBAL_VAR} ${LOCAL_VAR}"   # Print "Hello "
 
 #### 3. Arguments of a function
 
-In Bash programming, the arguments of a function are not explicitly declared. As you read it in the chapter "Bash syntax: Variables", the arguments of a script or a function are called **positional parameters**. They are listed and named like this: `$1`, `$2`, `$3`...
+The arguments of a function are not explicitly declared. As you read it in the chapter "Bash syntax: Variables", the arguments of a script or a function are called **positional parameters**. They are listed and named like this: `$1`, `$2`, `$3`...
 
 Passing a list of arguments to a function `display_text` will cause the positional parameters to be declared:
 
