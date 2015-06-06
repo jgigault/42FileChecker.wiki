@@ -75,7 +75,6 @@ display_text "This is the first argument"
 Arguments can only be text like in C programming and the array `**argv`. The tip consists in passing only the name of the array as an argument, declaring a local one and filling it by using a substitution by referenced name.
 
 ```bash
-declare -a MY_ARRAY=("First item" "Second item" "Third item")
 function display_array
 {
     OLD_IFS=$IFS
@@ -89,6 +88,7 @@ function display_array
     echo $MY_LOCAL_ARRAY[2]
 }
 
+declare -a MY_ARRAY=("First item" "Second item" "Third item")
 display_array MY_ARRAY                    # Call the function with the name of the array
 ```
 
