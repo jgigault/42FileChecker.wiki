@@ -117,7 +117,7 @@ fi
 ```bash
 # Convert a string into a command line
 declare ACTION="echo '42FileChecker' | cat -e"
-eval $ACTION        # Results in printing "42FileChecker$"
+eval $ACTION
 
 # Convert a list of arguments into a command line
 eval "echo" "42FileChecker" "|" "cat -e"
