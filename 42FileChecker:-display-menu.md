@@ -89,7 +89,10 @@ echo $VALUE                      # Print the numeric value of "1": 1
 
 ##### Check if an index is valid
 
+In the current example of menu, we set an array `MY_ARRAY` containing 3 indexes from 1 to 3. The arithmetic comparisons we need to do are: "greater than" 0 (-gt) and "less or equal than" 3 (-le). 3 is also the count number of items in the array, then we use the special symbol `#` before the name of the array to get its length and the special parameter `[@]` to expand all items of the array. `-a` is an "AND" operator that permits to join our two comparisons.
+
 ```bash
+# C equivalent: if (ord_value > 0 and ord_value <= length)
 if [ $ORD_VALUE -gt 0 -a $ORD_VALUE -le ${#MY_ACTIONS[@]} ]
 then
     # ...
