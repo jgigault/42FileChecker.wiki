@@ -112,7 +112,7 @@ fi
 
 ##### Evaluate a string as a command line
 
-`eval` is a builtin command that converts and interprets a string or a list of arguments as a command line:
+`eval` is a builtin command that interprets a string or a list of arguments as a command line:
 
 ```bash
 # Convert a string into a command line
