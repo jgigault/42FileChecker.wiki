@@ -112,6 +112,13 @@ fi
 
 ##### Evaluate a string as a command line
 
+`eval` is a builtin command that converts and interprets a string or a list of arguments as a command line:
+
 ```bash
-eval ${MY_ACTIONS[${ORD_VALUE}]}
+# Convert a string into a command line
+declare ACTION="echo '42FileChecker' | cat -e"
+eval $ACTION        # Results in printing "42FileChecker$"
+
+# Convert a list of arguments into a command line
+eval "echo" "42FileChecker" "|" "cat -e"
 ```
