@@ -71,11 +71,20 @@ display_menu
 
 ### Tips
 
-##### Convert ASCII number into numeric
+##### Convert ASCII number into numeric value
 
 ```bash
-local ORD_VALUE=$(LC_CTYPE=C printf '%d' "'$SELECTION")
-(( ORD_VALUE -= 48 ))
+function get_ord
+{
+    LC_CTYPE=C printf '%d' "'$1"
+}
+
+get_ord "1"                      # Print ASCII value of "1": 49
+get_ord "A"                      # Print ASCII value of "A": 65
+
+declare -i VALUE=$(get_ord "1")  # Save the result in a variable $VALUE
+(( VALUE -= 48 ))                # Do an arithmetic operation
+echo $VALUE                      # Print the numeric value of "1": 1
 ```
 
 ##### Check if an index is valid
