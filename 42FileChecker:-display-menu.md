@@ -99,6 +99,17 @@ then
 fi
 ```
 
+We also could have use the "zero" test (-z) that returns success when a string is empty:
+
+```bash
+# Invert the test by using the symbol '!'
+if [ ! -z ${MY_ACTIONS[$ORD_VALUE]} ]
+then
+    # This test causes an error when $ORD_VALUE is a negative number
+    # Array indexes can only be positive or zero
+fi
+```
+
 ##### Evaluate a string as a command line
 
 ```bash
