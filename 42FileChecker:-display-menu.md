@@ -66,3 +66,29 @@ function display_menu
 # Call the menu
 display_menu
 ```
+
+***
+
+#### Tips
+
+### Convert ASCII number into numeric
+
+```bash
+local ORD_VALUE=$(LC_CTYPE=C printf '%d' "'$SELECTION")
+(( ORD_VALUE -= 48 ))
+```
+
+### Check if an index is valid
+
+```bash
+if [ $ORD_VALUE -gt 0 -a $ORD_VALUE -le ${#MY_ACTIONS[@]} ]
+then
+    # ...
+fi
+```
+
+### Evaluate a string as a command line
+
+```bash
+eval ${MY_ACTIONS[${ORD_VALUE}]}
+```
