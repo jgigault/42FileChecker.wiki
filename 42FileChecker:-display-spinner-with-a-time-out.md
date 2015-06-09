@@ -18,7 +18,7 @@ function display_spinner
 
     # Calculate the number of maximum loop (time out)
     local -i MAX_LOOP
-    =$(awk -v t=$TIMEOUT -v d=$DELAY 'BEGIN {printf "%d", t/d}')
+    MAX_LOOP=$(awk -v t=$TIMEOUT -v d=$DELAY 'BEGIN {printf "%d", t/d}')
 
     # Start the loop until the child process has terminated
     while [ "$(ps a | awk '{print $1}' | grep $PID)" ];
