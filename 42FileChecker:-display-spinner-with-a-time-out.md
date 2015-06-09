@@ -4,7 +4,8 @@ Display an animated spinner until a child process has terminated and check for a
 
 ### Sample code
 
-[Original sources of this tip](http://fitnr.com/showing-a-bash-spinner.html) (Author: LOUIS MARASCIO)
+Credits for the animation tip: [Bash Spinner](http://fitnr.com/showing-a-bash-spinner.html) (Author: LOUIS MARASCIO) to what I added the time-out feature.
+
 
 ```bash
 function display_spinner
