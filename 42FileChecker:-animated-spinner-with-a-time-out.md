@@ -65,7 +65,7 @@ display_spinner $! 60  # Call the spinner animation with:
 
 ***
 
-#### Arithmetic operation with float numbers
+##### Arithmetic operation with float numbers
 
 ```bash
 local TIMEOUT=60
