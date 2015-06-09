@@ -116,7 +116,7 @@ Now, if you use the pattern $TMP with the removing parameter `%` applied to the 
 echo ${MY_STRING%"$TMP"}           # Print "A"
 ```
 
-Concatenate $TMP and ${MY_STRING%"$TMP"} results in moving the first character to the end of a string:
+Concatenate $TMP and ${MY_STRING%"$TMP"} results in moving the first character of $MY_STRING to the end of a string:
 
 ```bash
 MY_STRING=$TMP${MY_STRING%"$TMP"}
