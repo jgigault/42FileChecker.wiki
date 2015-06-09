@@ -92,7 +92,7 @@ fi
 
 ***
 
-##### Move the first character at the end of a string
+##### Move the first character to the end of a string
 
 Bash programming offers you a multitude of parameters for manipulating and/or expanding variables. Use a **removal parameter** `#` or `%` followed by a pattern for making a removing:
 * #\<pattern> removes the shortest match from the beginning
