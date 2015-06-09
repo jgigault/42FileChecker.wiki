@@ -2,7 +2,9 @@ Display an interactive menu in your Bash scripts like 42FileChecker does.
 
 ***
 
-<a name="code"></a>We are going to create a 3 items menu so that the user will be asked to type a number between 1 and 3. The idea is to read the sandard input from the keyboard with the function `read`, to check if an action has been defined in an array called `MY_ACTIONS` and finally to execute the action with the command `eval`:
+### <a name="code"></a>Example
+
+We are going to create a 3 items menu so that the user will be asked to type a number between 1 and 3. The idea is to read the sandard input from the keyboard with the function `read`, to check if an action has been defined in an array called `MY_ACTIONS` and finally to execute the action with the command `eval`:
 
 ```bash
 function do_libft
@@ -71,6 +73,8 @@ display_menu
 
 ### Tips
 
+***
+
 ##### <a name="tip1"></a>Convert ASCII number into numeric value
 
 ```bash
@@ -86,6 +90,8 @@ declare -i VALUE=$(get_ord "1")  # Save the result in a variable $VALUE
 (( VALUE -= 48 ))                # Do an arithmetic operation
 echo $VALUE                      # Print the numeric value of "1": 1
 ```
+
+***
 
 ##### <a name="tip2"></a>Check if an index is valid
 
@@ -109,6 +115,8 @@ then
     # Array indexes can only be positive or zero
 fi
 ```
+
+***
 
 ##### <a name="tip3"></a>Evaluate a string as a command line
 
