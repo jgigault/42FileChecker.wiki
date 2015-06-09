@@ -95,10 +95,10 @@ fi
 ##### Move the first character at the end of a string
 
 Bash programming offers you a multitude of parameters for manipulating and/or expanding variables. Use a **removal parameter** `#` or `%` followed by a pattern for making a removing:
-* # removes the shortest match from the beginning
-* ## removes the longest match from the beginning
-* % removes the shortest match from the end
-* %% removes the longest match from the end
+* #<pattern> removes the shortest match from the beginning
+* ##<pattern> removes the longest match from the beginning
+* %<pattern> removes the shortest match from the end
+* %%<pattern> removes the longest match from the end
 
 ```bash
 declare MY_STRING="ABCDEF"
