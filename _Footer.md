@@ -1,10 +1,10 @@
-* [What is Bash](https://github.com/jgigault/42FileChecker/wiki/What-is-Bash)
-* [What is a bash script](https://github.com/jgigault/42FileChecker/wiki/What-is-a-Bash-script)
-* [Bash syntax: Variables](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Variables)
+* [**What is Bash**](https://github.com/jgigault/42FileChecker/wiki/What-is-Bash)
+* [**What is a bash script**](https://github.com/jgigault/42FileChecker/wiki/What-is-a-Bash-script)
+* [**Bash syntax: Variables**](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Variables)
     - [1. Declaration](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Variables#part1)
     - [2. Substitution](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Variables#part2)
     - [3. Positional and special parameters](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Variables#part3)
-* [Bash syntax: Conditions](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Conditions)
+* [**Bash syntax: Conditions**](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Conditions)
     - [1. Conditional expressions](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Conditions#part1)
     - [2. If-then-else](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Conditions#part2)
     - [3. Case-in](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Conditions#part3)
@@ -16,12 +16,12 @@
 * Bash builtin commands
 * Bash tools: Grep, Awk, Sed, Cat
 * 42FileChecker: auto-update (git tool)
-* [42FileChecker: display menu](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-menu)
+* [**42FileChecker: display menu**](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-menu)
     - [Sample code](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-menu#code)
     - [Tips: Convert ASCII number into numeric value](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-menu#tip1)
     - [Tips: Check if an index is valid](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-menu#tip2)
     - [Tips: Evaluate a string as a command line](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-menu#tip3)
-* [42FileChecker: display spinner with a time out](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-spinner-with-a-time-out)
+* [**42FileChecker: display spinner with a time out**](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-spinner-with-a-time-out)
     - [Sample code](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-spinner-with-a-time-out#code)
 * 42FileChecker: static var test
 * 42FileChecker: makefile test
