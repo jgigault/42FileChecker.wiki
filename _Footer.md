@@ -17,7 +17,7 @@
 * Bash tools: Grep, Awk, Sed, Cat
 * 42FileChecker: auto-update (git tool)
 * [42FileChecker: display menu](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-menu)
-    - [Example](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-menu#code)
+    - [Sample code](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-menu#code)
     - [Tips: Convert ASCII number into numeric value](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-menu#tip1)
     - [Tips: Check if an index is valid](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-menu#tip2)
     - [Tips: Evaluate a string as a command line](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-menu#tip3)
