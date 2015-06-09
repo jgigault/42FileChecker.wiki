@@ -22,13 +22,13 @@ function display_spinner
     while [ "$(ps a | awk '{print $1}' | grep $PID)" ];
     do
         # Get the current frame
-        local TMP=${SPIN_SYMBOLS#?}
+        local CURRENT=${SPIN_SYMBOLS#?}
 
         # Display the current frame and the time out
-        printf " [%c] %-4d " "$SPIN_SYMBOLS" "$MAX_LOOP"
+        printf " [%c] %-4d " "$CURRENT" "$MAX_LOOP"
 
         # Move the current frame at the end
-        local SPIN_SYMBOLS=$TMP${SPIN_SYMBOLS%"$TMP"}
+        local SPIN_SYMBOLS=$CURRENT${SPIN_SYMBOLS%"$CURRENT"}
 
         # Wait during the delay and erase the current frame
         sleep $DELAY
