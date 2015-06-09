@@ -14,7 +14,7 @@ function display_spinner
     local TIMEOUT=$2           # 2st argument: Time out in seconds
 
     local DELAY=0.75           # Delay for each frame of the animation
-    local FRAMES='/-\|'        # Each symbol is a frame of the animation
+    local FRAMES='|/-\'        # Each symbol is a frame of the animation
 
     # Calculate the number of maximum loop (time out)
     local -i MAX_LOOP
@@ -23,14 +23,14 @@ function display_spinner
     # Start the loop until the child process has terminated
     while [ ! -z "$(ps a | awk '{print $1}' | grep $PID)" ];
     do
-        # Get the current frame (last symbol of $FRAMES)
-        local CURRENT=${FRAMES#?}
+        # Get the current frame (first symbol of $FRAMES)
+        local TMP=${FRAMES#?}
 
         # Display the current frame and the time out
-        printf " [%c] %-4d " "$CURRENT" "$MAX_LOOP"
+        printf " [%c] %-4d " "$FRAMES" "$MAX_LOOP"
 
-        # Move the current frame at the beginning of $FRAMES
-        FRAMES=$CURRENT${FRAMES%"$CURRENT"}
+        # Move the current frame at the end of $FRAMES
+        FRAMES=$TMP${FRAMES%"$TMP"}
 
         # Wait during the delay and erase the current frame
         sleep $DELAY
@@ -88,13 +88,15 @@ done
 
 ***
 
-##### Place the last character of a string at the beginning
+##### Move the first character at the end of a string
 
 ```bash
 declare MY_STRING="ABCDEF"
 echo $MY_STRING                    # Print "ABCDEF"
 
-declare CHAR=${MY_STRING#?}
-MY_STRING=$CHAR${MY_STRING%"$CHAR"}
-echo $MY_STRING                    # Print "FABCDE"
+declare TMP=${MY_STRING#?}
+echo $TMP                          # Print "BCDEF"
+
+MY_STRING=$TMP${MY_STRING%"$TMP"}
+echo $MY_STRING                    # Print "BCDEFA"
 ```
