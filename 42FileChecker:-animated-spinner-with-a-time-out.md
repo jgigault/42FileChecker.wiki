@@ -96,17 +96,29 @@ fi
 
 Bash programming offers you a multitude of parameters for manipulating and/or expanding variables. Use a **removal parameter** `#` or `%` followed by a pattern for making a removing:
 * #\<pattern> removes the shortest match from the beginning
-* ##<pattern> removes the longest match from the beginning
-* %<pattern> removes the shortest match from the end
-* %%<pattern> removes the longest match from the end
+* ##\<pattern> removes the longest match from the beginning
+* %\<pattern> removes the shortest match from the end
+* %%\<pattern> removes the longest match from the end
+
+The symbol `?` in a pattern means "Any one character", so that the substitution `#?` means "Remove one character, from the beginning of the string":
 
 ```bash
 declare MY_STRING="ABCDEF"
 echo $MY_STRING                    # Print "ABCDEF"
 
-declare TMP=${MY_STRING#?}         # Remove the first character
+declare TMP=${MY_STRING#?}
 echo $TMP                          # Print "BCDEF"
+```
 
+If you use the pattern $TMP and the removing parameter `%` applied to the string $MY_STRING, that means you wants to remove the string "BCDEF" from the end of "ABCDEF", resulting in the character "A":
+
+```bash
+echo ${MY_STRING%"$TMP"}           # Print "A"
+```
+
+Concatenate $TMP and ${MY_STRING%"$TMP"} results in moving the first character to the end of a string:
+
+```bash
 MY_STRING=$TMP${MY_STRING%"$TMP"}
 echo $MY_STRING                    # Print "BCDEFA"
 ```
