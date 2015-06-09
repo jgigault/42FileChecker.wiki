@@ -58,3 +58,19 @@ display_spinner $! 60  # Call the spinner animation with:
                        # - 1st argument: the last PID
                        # - 2nd argument: time out in seconds
 ```
+
+***
+
+### Tips
+
+***
+
+#### Arithmetic operation with float numbers
+
+```bash
+local TIMEOUT=60
+local DELAY=0.75
+local -i MAX_LOOP
+
+MAX_LOOP=$(awk -v t=$TIMEOUT -v d=$DELAY 'BEGIN {printf "%d", t/d}')
+```
