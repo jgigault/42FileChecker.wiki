@@ -4,4 +4,4 @@ Display an animated spinner until a child process has terminated like 42FileChec
 
 ### Sample code
 
-(Original sources of this tip)[http://fitnr.com/showing-a-bash-spinner.html]
+[Original sources of this tip](http://fitnr.com/showing-a-bash-spinner.html)
