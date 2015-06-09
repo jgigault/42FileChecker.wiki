@@ -3,10 +3,10 @@
 * [Bash syntax: Variables](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Variables)
 * [Bash syntax: Conditions](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Conditions)
 * [Bash syntax: Functions](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Functions)
-    1. [Syntax of a function](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Functions#part1)
-    2. [Local and global variables](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Functions#part2)
-    3. [Arguments of a function](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Functions#part3)
-    4. [Passing an array as argument](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Functions#part4)
+    - [1. Syntax of a function](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Functions#part1)
+    - [2. Local and global variables](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Functions#part2)
+    - [3. Arguments of a function](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Functions#part3)
+    - [4. Passing an array as argument](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Functions#part4)
 * Bash builtin commands
 * Bash tools: Grep, Awk, Sed, Cat
 * 42FileChecker: auto-update (git tool)
