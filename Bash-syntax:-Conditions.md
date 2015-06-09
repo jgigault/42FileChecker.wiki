@@ -2,7 +2,7 @@ Sometimes you want a command to be executed or not...
 
 ***
 
-#### 1. Conditional expressions
+#### <a name="part1"></a>1. Conditional expressions
 
 A conditional expression si similar to an Yes-no question in the real life, it has to return a boolean value (true or false). In bash programming language the value of true is `0` (that means `success`) and false is a non-zero value.
 
@@ -50,7 +50,7 @@ let "$EXAM_RATE >= 75"
 
 ***
 
-#### 2. If-then-else
+#### <a name="part2"></a>2. If-then-else
 
 The `if-then-else` construct requires a conditional expression. If the result of the expression is true, the commands that follow the `then` are executed. Otherwise the script execution continues in the optional `else` block or, if it does not exist, continues after the keyword `fi` which ends the `if-then-else` construct:
 
@@ -78,7 +78,7 @@ fi
 
 ***
 
-#### 3. Case-in
+#### <a name="part3"></a>3. Case-in
 
 Rather than creating a long sequence of `if` and `elif` when you want a single value to be compared with several patterns, use the `case-in` statement whose closing tag is `esac`: 
 
