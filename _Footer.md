@@ -21,7 +21,8 @@
     - [Tips: Convert ASCII number into numeric value](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-menu#tip1)
     - [Tips: Check if an index is valid](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-menu#tip2)
     - [Tips: Evaluate a string as a command line](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-menu#tip3)
-* 42FileChecker: display spinner
+* [42FileChecker: display spinner with a time out](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-spinner-with-a-time-out)
+    - [Sample code](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-display-spinner-with-a-time-out#code)
 * 42FileChecker: static var test
 * 42FileChecker: makefile test
 * 42FileChecker: forbidden functions test
