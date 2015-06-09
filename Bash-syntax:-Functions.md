@@ -2,7 +2,7 @@ Functions enable you to structure your code, to increase readability and to avoi
 
 ***
 
-#### 1. Syntax of a function
+#### <a name="part1"></a>1. Syntax of a function
 
 Declare a function by using the keyword `function` followed by its name:
 
@@ -33,7 +33,7 @@ echo $?            # Print the exit status of the last command
 
 ***
 
-#### 2. Local and global variables
+#### <a name="part2"></a>2. Local and global variables
 
 When you declare a variable, wherever in a script and even in a function, its reference is globally accessible. To specify a variable to be local only, use the keyword `local`:
 
@@ -51,7 +51,7 @@ echo "${GLOBAL_VAR} ${LOCAL_VAR}"   # Print "Hello "
 
 ***
 
-#### 3. Arguments of a function
+#### <a name="part3"></a>3. Arguments of a function
 
 The arguments of a function are not explicitly declared. As you read it in the chapter "Bash syntax: Variables", the arguments of a script or a function are called **positional parameters**. They are listed and named like this: `$1`, `$2`, `$3`...
 
@@ -70,7 +70,7 @@ display_text "This is the first argument"
 
 ***
 
-#### 4. Passing an array as argument
+#### <a name="part4"></a>4. Passing an array as argument
 
 Arguments can only be text like in C programming and the array `**argv`. The tip consists in passing only the name of the array as an argument, declaring a local one and filling it by using a substitution by referenced name.
 
