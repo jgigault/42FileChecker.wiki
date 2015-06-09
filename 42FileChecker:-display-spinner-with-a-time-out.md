@@ -9,32 +9,45 @@ Display an animated spinner until a child process has terminated and check for a
 ```bash
 function display_spinner
 {
-    local PID=$1
-    local TIMEOUT=$2
+    local PID=$1               # 1st argument: PID of the child process
+    local TIMEOUT=$2           # 2st argument: Time out in seconds
 
-    local DELAY=0.75
-    local SPIN_SYMBOLS='|/-\'
+    local DELAY=0.75           # Delay for each frame of the animation
+    local SPIN_SYMBOLS='|/-\'  # Each symbol will be used as a frame of the animation
 
-    local MAX_LOOP=$(awk -v timeout=$TIMEOUT -v delay=$DELAY 'BEGIN {printf "%d", timeout/delay}')
+    # Calculate the number of maximum loop (time out)
+    local -i MAX_LOOP=$(awk -v timeout=$TIMEOUT -v delay=$DELAY 'BEGIN {printf "%d", timeout/delay}')
 
+    # Start the loop until the child process has terminated
     while [ "$(ps a | awk '{print $1}' | grep $PID)" ];
     do
-        local temp=${SPIN_SYMBOLS#?}
+        # Get the current frame
+        local TMP=${SPIN_SYMBOLS#?}
+
+        # Display the current frame and the time out
         printf " [%c] %-4d " "$SPIN_SYMBOLS" "$MAX_LOOP"
-        local SPIN_SYMBOLS=$temp${SPIN_SYMBOLS%"$temp"}
+
+        # Move the current frame at the end
+        local SPIN_SYMBOLS=$TMP${SPIN_SYMBOLS%"$TMP"}
+
+        # Wait during the delay and erase the current frame
         sleep $DELAY
         printf "\b\b\b\b\b\b\b\b\b\b"
 
+        # If the time out has been reached, kill the child process and exit function
         if [ "$MAX_LOOP" -le 0 ]
         then
-            kill $PID
-            wait $! 2>/dev/null
-            return
+            kill $PID            # Call the builtin kill
+            wait $! 2>/dev/null  # Wait for the killing process has terminated
+            return               # Exit the function
         fi
-    (( MAX_LOOP -= 1 ))
+
+        # Decrement the time out
+        (( MAX_LOOP -= 1 ))
+
     done
 }
 
-(sleep 10) &
-display_spinner $! 60
+(sleep 10) &           # Send a process to the background
+display_spinner $! 60  # Call the spinner animation with the last PID and a time out in seconds
 ```
