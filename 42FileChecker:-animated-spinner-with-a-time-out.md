@@ -110,7 +110,7 @@ declare TMP=${MY_STRING#?}
 echo $TMP                          # Print "BCDEF"
 ```
 
-If you use the pattern $TMP and the removing parameter `%` applied to the string $MY_STRING, that means you wants to remove the string "BCDEF" from the end of "ABCDEF", resulting in the character "A":
+Now, if you use the pattern $TMP with the removing parameter `%` applied to the string $MY_STRING, that means you want to remove the string "BCDEF" from the end of "ABCDEF", resulting in the character "A":
 
 ```bash
 echo ${MY_STRING%"$TMP"}           # Print "A"
