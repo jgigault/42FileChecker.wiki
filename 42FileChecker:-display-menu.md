@@ -2,7 +2,7 @@ Display an interactive menu in your Bash scripts like 42FileChecker does.
 
 ***
 
-We are going to create a 3 items menu so that the user will be asked to type a number between 1 and 3. The idea is to read the sandard input from the keyboard with the function `read`, to check if an action has been defined in an array called `MY_ACTIONS` and finally to execute the action with the command `eval`:
+<a id="code"></a>We are going to create a 3 items menu so that the user will be asked to type a number between 1 and 3. The idea is to read the sandard input from the keyboard with the function `read`, to check if an action has been defined in an array called `MY_ACTIONS` and finally to execute the action with the command `eval`:
 
 ```bash
 function do_libft
@@ -71,7 +71,7 @@ display_menu
 
 ### Tips
 
-##### Convert ASCII number into numeric value
+##### <a id="tip1"></a>Convert ASCII number into numeric value
 
 ```bash
 function get_ord
@@ -87,7 +87,7 @@ declare -i VALUE=$(get_ord "1")  # Save the result in a variable $VALUE
 echo $VALUE                      # Print the numeric value of "1": 1
 ```
 
-##### Check if an index is valid
+##### <a id="tip2"></a>Check if an index is valid
 
 In the current example of menu, we set an array `MY_ARRAY` containing 3 indexes from 1 to 3. The arithmetic comparisons we need to do are: "greater than" 0 (-gt) and "less or equal than" 3 (-le). 3 is also the count number of items in the array, then we use the special symbol `#` before the name of the array to get its length and the special parameter `[@]` to expand all items of the array. `-a` is an "AND" operator that permits to join our two comparisons.
 
@@ -110,7 +110,7 @@ then
 fi
 ```
 
-##### Evaluate a string as a command line
+##### <a id="tip3"></a>Evaluate a string as a command line
 
 `eval` is a builtin command that interprets a string or a list of arguments as a command line:
 
