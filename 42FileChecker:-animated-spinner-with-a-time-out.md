@@ -90,6 +90,11 @@ done
 
 ##### Move the first character at the end of a string
 
+* # removes the shortest match from the beginning
+* ## removes the longest match from the beginning
+* % removes the shortest match from the end
+* %% removes the longest match from the end
+
 ```bash
 declare MY_STRING="ABCDEF"
 echo $MY_STRING                    # Print "ABCDEF"
