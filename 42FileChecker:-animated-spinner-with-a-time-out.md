@@ -21,7 +21,7 @@ function display_spinner
     MAX_LOOP=$(awk -v t=$TIMEOUT -v d=$DELAY 'BEGIN {printf "%d", t/d}')
 
     # Start the loop until the child process has terminated
-    while [ "$(ps a | awk '{print $1}' | grep $PID)" ];
+    while [ ! -z "$(ps a | awk '{print $1}' | grep $PID)" ];
     do
         # Get the current frame (last symbol of $FRAMES)
         local CURRENT=${FRAMES#?}
@@ -68,9 +68,33 @@ display_spinner $! 60  # Call the spinner animation with:
 ##### Arithmetic operation with float numbers
 
 ```bash
-local TIMEOUT=60
-local DELAY=0.75
-local -i MAX_LOOP
+local N1=60
+local N2=0.75
+local RESULT
 
-MAX_LOOP=$(awk -v t=$TIMEOUT -v d=$DELAY 'BEGIN {printf "%d", t/d}')
+RESULT=$(awk -v n1=$N1 -v n2=$N2 'BEGIN {printf "%.2f", n1/n2}')
+```
+
+***
+
+##### Check if a process ID has terminated
+
+```bash
+while [ ! -z "$(ps a | awk '{print $1}' | grep $PID)" ];
+do
+    echo "$PID is running"
+done
+```
+
+***
+
+##### Place the last character of a string at the beginning
+
+```bash
+declare MY_STRING="ABCDEF"
+echo $MY_STRING     # Print "ABCDEF"
+
+declare CHAR=${MY_STRING#?}
+MY_STRING=$CHAR${MY_STRING%"$CHAR"}
+echo $MY_STRING     # Print "FABCDE"
 ```
