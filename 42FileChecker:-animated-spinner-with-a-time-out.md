@@ -51,7 +51,9 @@ function display_spinner
     done
 }
 
-(sleep 10) &           # Send a process to the background
+(sleep 10) &           # Send a process to the background with '&'
+                       # e.g.: (ft_ls -R /) &
+
 display_spinner $! 60  # Call the spinner animation with:
                        # - 1st argument: the last PID
                        # - 2nd argument: time out in seconds
