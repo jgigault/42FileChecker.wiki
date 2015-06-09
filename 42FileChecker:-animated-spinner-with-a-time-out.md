@@ -94,7 +94,7 @@ fi
 
 ##### Move the first character at the end of a string
 
-Bash programming offers you a multitude of parameters for manipulating and/or expanding variables. Use `#` or `%` followed by a pattern for making a removing:
+Bash programming offers you a multitude of parameters for manipulating and/or expanding variables. Use a **removal parameter** `#` or `%` followed by a pattern for making a removing:
 * # removes the shortest match from the beginning
 * ## removes the longest match from the beginning
 * % removes the shortest match from the end
@@ -104,7 +104,7 @@ Bash programming offers you a multitude of parameters for manipulating and/or ex
 declare MY_STRING="ABCDEF"
 echo $MY_STRING                    # Print "ABCDEF"
 
-declare TMP=${MY_STRING#?}
+declare TMP=${MY_STRING#?}         # Remove the first character
 echo $TMP                          # Print "BCDEF"
 
 MY_STRING=$TMP${MY_STRING%"$TMP"}
