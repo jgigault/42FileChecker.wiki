@@ -94,6 +94,7 @@ fi
 
 ##### Move the first character at the end of a string
 
+Bash programming offers you a multitude of parameters for manipulating and/or expanding variables. Use `#` or `%` followed by a pattern for making a removing:
 * # removes the shortest match from the beginning
 * ## removes the longest match from the beginning
 * % removes the shortest match from the end
