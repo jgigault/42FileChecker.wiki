@@ -81,6 +81,7 @@ RESULT=$(awk -v n1=$N1 -v n2=$N2 'BEGIN {printf "%.2f", n1/n2}')
 
 ```bash
 declare PID=1234567
+
 if [ ! -z "$(ps a | awk '{print $1}' | grep $PID)" ];
 then
     echo "$PID is running"
