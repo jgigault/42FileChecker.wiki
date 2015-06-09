@@ -24,7 +24,7 @@ function display_spinner
     while [ "$(ps a | awk '{print $1}' | grep $PID)" ];
     do
         # Get the current frame (last symbol of $FRAMES)
-        CURRENT=${FRAMES#?}
+        local CURRENT=${FRAMES#?}
 
         # Display the current frame and the time out
         printf " [%c] %-4d " "$CURRENT" "$MAX_LOOP"
