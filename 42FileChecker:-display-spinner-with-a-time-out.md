@@ -2,7 +2,7 @@ Display an animated spinner until a child process has terminated and check for a
 
 ***
 
-### Sample code
+### <a name="code"></a>Sample code
 
 Credits for this tip: [Bash Spinner](http://fitnr.com/showing-a-bash-spinner.html) (Author: LOUIS MARASCIO) to which I added the time-out feature.
 
