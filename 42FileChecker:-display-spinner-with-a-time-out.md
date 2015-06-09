@@ -13,10 +13,11 @@ function display_spinner
     local TIMEOUT=$2           # 2st argument: Time out in seconds
 
     local DELAY=0.75           # Delay for each frame of the animation
-    local SPIN_SYMBOLS='/-\|'  # Each symbol will be used as a frame of the animation
+    local SPIN_SYMBOLS='/-\|'  # Each symbol is a frame of the animation
 
     # Calculate the number of maximum loop (time out)
-    local -i MAX_LOOP=$(awk -v timeout=$TIMEOUT -v delay=$DELAY 'BEGIN {printf "%d", timeout/delay}')
+    local -i MAX_LOOP
+    =$(awk -v t=$TIMEOUT -v d=$DELAY 'BEGIN {printf "%d", t/d}')
 
     # Start the loop until the child process has terminated
     while [ "$(ps a | awk '{print $1}' | grep $PID)" ];
@@ -39,7 +40,7 @@ function display_spinner
         if [ "$MAX_LOOP" -le 0 ]
         then
             kill $PID            # Call the builtin kill
-            wait $! 2>/dev/null  # Wait for the killing process has terminated
+            wait $! 2>/dev/null  # Wait for the killing process
             return               # Exit the function
         fi
 
@@ -50,5 +51,5 @@ function display_spinner
 }
 
 (sleep 10) &           # Send a process to the background
-display_spinner $! 60  # Call the spinner animation with the last PID and a time out in seconds
+display_spinner $! 60  # Call the spinner animation
 ```
