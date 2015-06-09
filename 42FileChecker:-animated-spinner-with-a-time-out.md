@@ -92,9 +92,9 @@ done
 
 ```bash
 declare MY_STRING="ABCDEF"
-echo $MY_STRING     # Print "ABCDEF"
+echo $MY_STRING                    # Print "ABCDEF"
 
 declare CHAR=${MY_STRING#?}
 MY_STRING=$CHAR${MY_STRING%"$CHAR"}
-echo $MY_STRING     # Print "FABCDE"
+echo $MY_STRING                    # Print "FABCDE"
 ```
