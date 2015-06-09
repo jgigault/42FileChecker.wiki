@@ -2,7 +2,7 @@ The syntax of the variables in Bash programming language is flexible. Unlike man
 
 ***
 
-#### 1. Declaration
+#### <a name="part1"></a>1. Declaration
 
 Declare a variable by simply typing its name immediatly followed by the operator `=`:
 
@@ -45,7 +45,7 @@ Now we have declared a variable named MY_VAR and filled its content. This variab
 
 ***
 
-#### 2. Substitution
+#### <a name="part2"></a>2. Substitution
 
 To manipulate an assigned value of a variable, use the special character `$` followed by the variable name:
 
@@ -94,7 +94,7 @@ MY_ARRAY is an array filled with 3 elements. MY_VAR stores a reference to the se
 
 ***
 
-#### 3. Positional and special parameters
+#### <a name="part3"></a>3. Positional and special parameters
 
 A shell script or a shell function shall be invoked with a list of arguments. We call it the **positional parameters** which are similar to the pointer to strings 'argv' in a C program. A positional parameter is like a variable whose name is a number other than 0. Calling your script with the command `./my_script "arg1" "arg2"` will declare two positional parameters `1` and `2` with the assigned value "arg1" and "arg2":
 
