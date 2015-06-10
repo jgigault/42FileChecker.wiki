@@ -16,7 +16,7 @@ function display_spinner
     local DELAY=0.75           # Delay for each frame of the animation
     local FRAMES='|/-\'        # Each symbol is a frame of the animation
 
-    # Calculate the maximum number of loop (time out)
+    # Calculate the maximum number of loops (time out)
     local -i MAX_LOOP
     MAX_LOOP=$(awk -v t=$TIMEOUT -v d=$DELAY 'BEGIN {printf "%d", t/d}')
 
