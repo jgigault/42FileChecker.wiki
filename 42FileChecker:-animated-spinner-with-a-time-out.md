@@ -23,13 +23,11 @@ function display_spinner
     # Start the loop until the child process has terminated
     while [ ! -z "$(ps a | awk '{print $1}' | grep $PID)" ];
     do
-        # Get the current frame (first symbol of $FRAMES)
-        local TMP=${FRAMES#?}
-
         # Display the current frame and the time out
         printf " [%c] %-4d " "$FRAMES" "$MAX_LOOP"
 
         # Move the current frame at the end of $FRAMES
+        local TMP=${FRAMES#?}
         FRAMES=$TMP${FRAMES%"$TMP"}
 
         # Wait during the delay and erase the current frame
