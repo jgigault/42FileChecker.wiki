@@ -23,6 +23,15 @@ function display_spinner
     # Start the loop until the child process has terminated
     while [ ! -z "$(ps a | awk '{print $1}' | grep $PID)" ];
     do
+        # If the time out has been reached:
+        # kill the child process and exit function
+        if [ "$MAX_LOOP" -le 0 ]
+        then
+            kill $PID            # Call the builtin kill
+            wait $! 2>/dev/null  # Wait for the killing process
+            return               # Exit the function
+        fi
+
         # Display the current frame and the time out
         printf " [%c] %-4d " "$FRAMES" "$MAX_LOOP"
 
@@ -33,15 +42,6 @@ function display_spinner
         # Wait during the delay and erase the current frame
         sleep $DELAY
         printf "\b\b\b\b\b\b\b\b\b\b"
-
-        # If the time out has been reached:
-        # kill the child process and exit function
-        if [ "$MAX_LOOP" -le 0 ]
-        then
-            kill $PID            # Call the builtin kill
-            wait $! 2>/dev/null  # Wait for the killing process
-            return               # Exit the function
-        fi
 
         # Decrement the time out
         (( MAX_LOOP -= 1 ))
