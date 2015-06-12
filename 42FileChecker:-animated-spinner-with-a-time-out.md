@@ -88,7 +88,7 @@ echo "The PID of the background process is: $!"
 echo "The script does immediately continue its execution"
 ```
 
-The `ps` utility (process status) enables you to see the list of current processes that are currently running. If you know the PID (process ID) of a process, you can parse the `ps` result and check if it is still running, as following:
+The `ps` utility (process status) enables you to see the list of processes that are currently running. If you know the PID (process ID) of a process, you can parse the `ps` result and check if it is still running, as following:
 
 ```bash
 # Print the list of running processes
