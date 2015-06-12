@@ -85,7 +85,7 @@ awk -v n1=60 'BEGIN {print n1}'
 awk -v n1=60 -v n2=0.75 'BEGIN {print n1, n2}'
 ```
 
-Now we have `n1` and `n2` declared in the awk script, we can use `printf` and its float format `f` with precision. Save the result in a variable $RESULT:
+Now we have `n1` and `n2` declared in the awk script, we can use `printf` and its float format `f` with precision and save the result in a variable $RESULT:
 
 ```bash
 declare N1=60
