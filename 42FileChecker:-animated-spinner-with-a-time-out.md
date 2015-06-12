@@ -77,11 +77,38 @@ RESULT=$(awk -v n1=$N1 -v n2=$N2 'BEGIN {printf "%.2f", n1/n2}')
 
 ##### Check if a process ID has terminated
 
+The first idea is to send a process to the background by using the symbol `&` at the end of the command line, and then to do something else until it has terminated. You must send the process to the background otherwise you won't be able to do anything:
+
+```bash
+ft_ls -R /            # This process is executed normally
+echo "The script has been waiting for it to terminate"
+
+(ft_ls -R /) &        # This process is sent to background
+echo "The PID of the background process is: $!"
+echo "The script does immediately continue its execution"
+```
+
+The `ps` utility (process status) enable you to see the list of current processes that are currently running. If you know the PID (process ID) of a process, you can parse the `ps` result and check if it is still running, as following:
+
+```bash
+# Print the list of running processes
+ps a                 
+
+# Scan each line with 'awk' and print only the first column (PID)
+ps a | awk '{print $1}'
+
+# Look for a PID with 'grep' and print it
+ps a | awk '{print $1}' | grep $PID
+```
+
+When the result if an empty string, that means the process $PID is not running and has terminated. Use this command in a loop and test if it is not empty by using the zero test `-z`:
+
 ```bash
 (ft_ls -R /) &                   # Send a process to background
 declare PID=$!                   # And save its ID in a variable
 
 # Start a loop while $PID is found in the list of process status
+# '-z' is success if the string is empty, use '!' to inverse the status
 while [ ! -z "$(ps a | awk '{print $1}' | grep $PID)" ];
 do
     echo "$PID is still running"
