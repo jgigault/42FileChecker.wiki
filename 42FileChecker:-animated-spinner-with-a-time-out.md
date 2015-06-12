@@ -63,7 +63,7 @@ display_spinner $! 60  # Call the spinner animation with:
 
 ***
 
-##### Arithmetic operation with floating numbers
+##### <a name="tip1"></a>Arithmetic operation with floating numbers
 
 Bash programming does not allow to manipulate floating numbers. When you assign a floating number to a variable, the Shell interprets this variable as a common string:
 
@@ -100,7 +100,7 @@ RESULT=$(awk -v n1=$N1 -v n2=$N2 'BEGIN {printf "%.2f", n1-n2}')  # Substract
 
 ***
 
-##### Check if a process ID has terminated
+##### <a name="tip2"></a>Check if a process ID has terminated
 
 The first idea is to send a process to the background by using the symbol `&` at the end of the command line, and then to do something else until it has terminated. You must send the process to the background otherwise you won't be able to do anything:
 
@@ -145,7 +145,7 @@ echo "$PID has terminated"
 
 ***
 
-##### Move the first character to the end of a string
+##### <a name="tip3"></a>Move the first character to the end of a string
 
 Bash programming offers you a multitude of parameters for manipulating and/or expanding variables. Use a **removal parameter** `#` or `%` followed by a pattern for making a removing:
 * #\<pattern> removes the shortest match from the beginning
