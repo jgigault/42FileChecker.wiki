@@ -18,11 +18,14 @@
 * 42FileChecker: auto-update (git tool)
 * [**42FileChecker: interactive menu**](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-interactive-menu)
     - [Sample code](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-interactive-menu#code)
-    - [Tips: Convert ASCII number into numeric value](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-interactive-menu#tip1)
-    - [Tips: Check if an index is valid](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-interactive-menu#tip2)
-    - [Tips: Evaluate a string as a command line](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-interactive-menu#tip3)
+    - [Tip: Convert ASCII number into numeric value](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-interactive-menu#tip1)
+    - [Tip: Check if an index is valid](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-interactive-menu#tip2)
+    - [Tip: Evaluate a string as a command line](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-interactive-menu#tip3)
 * [**42FileChecker: animated spinner with a time out**](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-animated-spinner-with-a-time-out)
     - [Sample code](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-animated-spinner-with-a-time-out#code)
+    - [Tip: Arithmetic operation with floating numbers](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-animated-spinner-with-a-time-out#tip1)
+    - [Tip: Check if a process ID has terminated](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-animated-spinner-with-a-time-out#tip2)
+    - [Tip: Move the first character to the end of a string](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-animated-spinner-with-a-time-out#tip3)
 * 42FileChecker: static var test
 * 42FileChecker: makefile test
 * 42FileChecker: forbidden functions test
