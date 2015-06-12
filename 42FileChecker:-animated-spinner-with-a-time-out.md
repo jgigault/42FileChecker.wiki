@@ -101,7 +101,7 @@ ps a | awk '{print $1}'
 ps a | awk '{print $1}' | grep $PID
 ```
 
-When the result if an empty string, that means the process $PID is not running and has terminated. Use this command in a loop and test if it is not empty by using the zero test `-z`:
+When the result if an empty string, that means the process $PID is not running and has terminated. Use this command in a loop and test if it is an empty string by using the zero test `-z`:
 
 ```bash
 (ft_ls -R /) &                   # Send a process to background
