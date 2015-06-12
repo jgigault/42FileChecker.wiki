@@ -78,14 +78,17 @@ RESULT=$(awk -v n1=$N1 -v n2=$N2 'BEGIN {printf "%.2f", n1/n2}')
 ##### Check if a process ID has terminated
 
 ```bash
-declare PID=1234567
+(ft_ls -R /) &                   # Send a process to background
+declare PID=$!                   # And save its ID in a variable
 
-if [ ! -z "$(ps a | awk '{print $1}' | grep $PID)" ];
-then
-    echo "$PID is running"
-else
-    echo "$PID is not running"
-fi
+# Start a loop while $PID is found in the list of process status
+while [ ! -z "$(ps a | awk '{print $1}' | grep $PID)" ];
+do
+    echo "$PID is still running"
+    wait 0.75                    # Wait 0.75 seconds and re-loop
+done
+echo "$PID has terminated"
+
 ```
 
 ***
