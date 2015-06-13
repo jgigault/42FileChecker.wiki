@@ -1,5 +1,4 @@
-42FileChecker features a speedtest. Here is how it works!
-Note: This is not a reliable test ;-)
+42FileChecker features a speedtest for comparing two programs, here is how it works! (Note: This is not a reliable test)
 
 ***
 
