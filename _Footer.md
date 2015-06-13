@@ -34,4 +34,4 @@
     - [Sample code](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-speed-test#code)
     - [Tip: Redirect outputs of a command line](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-speed-test#tip1)
     - [Tip: Count the number of lines of a file](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-speed-test#tip2)
-    - [Tip: Execute a command and save its result in a variable](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-speed-test#tip3)
+    - [Tip: Execute a command and save the result in a variable](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-speed-test#tip3)
