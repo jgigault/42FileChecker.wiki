@@ -6,8 +6,8 @@ Note: This is not a reliable test ;-)
 ### <a name="code"></a>Sample code
 
 ```bash
-# This function executes a command and returns the number of lines written
-# It returns -1 if the program has failed or terminated in less than $TIMEOUT
+# This function executes a command and returns the number of lines of output
+# Returns -1 if the program has failed or terminated in less than $TIMEOUT seconds
 function speedtest_exec_command
 {
     local COMMAND=$1              # The program to execute
