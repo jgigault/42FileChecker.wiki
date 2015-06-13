@@ -10,12 +10,12 @@ Note: This is not a reliable test ;-)
 # It returns -1 if the program has failed or terminated in less than $TIMEOUT
 function speedtest_exec_command
 {
-    local COMMAND=$1              # The program and its arguments
+    local COMMAND=$1              # The program to execute
     local TIMEOUT=30              # Duration of execution of the test
     local LOGFILE=.tmp_speedtest  # Temporary file to save outputs
     local TOTAL                   # Value to return
 
-    # Execute the command, redirect outputs, send it to background and get PID
+    # Execute, redirect outputs, send it to background and get PID
     ($COMMAND 1>$LOGFILE 2>&1) &
     local PID=$!
 
@@ -30,7 +30,7 @@ function speedtest_exec_command
         # ...and count the number of lines written in the temporary file
         TOTAL=$(cat $LOGFILE | wc -l | sed 's/[^0-9]*//g')
     else
-        # If not, the program has failed running the minimum duration for the test
+        # If not, the program has failed running the minimum duration
         TOTAL=-1
     fi
 
