@@ -75,12 +75,12 @@ speedtest "ft_ls" "ls" "-1R /"
 
 ***
 
-#### <a name="tip1"></a>Redirect outputs of a command line
+##### <a name="tip1"></a>Redirect outputs of a command line
 
 ***
 
-#### <a name="tip2"></a>Count the number of lines of a file
+##### <a name="tip2"></a>Count the number of lines of a file
 
 ***
 
-#### <a name="tip3"></a>Execute a command and save its result in a variable
+##### <a name="tip3"></a>Execute a command and save its result in a variable
