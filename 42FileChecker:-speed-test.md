@@ -37,7 +37,7 @@ function speedtest_exec_command
     printf "%d" "$TOTAL"    # and print the returned value $TOTAL
 }
 
-# This is the main function and takes 3 arguments:
+# This is the main function that takes 3 arguments:
 # - The name of the Student's program
 # - The name of the original Unix program
 # - The arguments to pass to each program on execution
