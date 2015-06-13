@@ -68,3 +68,19 @@ function speedtest
 # Call the speedtest (e.g: compare 'ft_ls' and 'ls')
 speedtest "ft_ls" "ls" "-1R /"
 ```
+
+***
+
+### Tips
+
+***
+
+#### <a name="tip1"></a>Redirect outputs of a command line
+
+***
+
+#### <a name="tip2"></a>Count the number of lines of a file
+
+***
+
+#### <a name="tip3"></a>Execute a command and save its result in a variable
