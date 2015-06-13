@@ -112,7 +112,7 @@ echo "Number of lines: $TOTAL"
 
 ***
 
-##### <a name="tip3"></a>Execute a command and save its result in a variable
+##### <a name="tip3"></a>Execute a command and save the result in a variable
 
 ```bash
 function print_something
