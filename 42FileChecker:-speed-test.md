@@ -37,24 +37,34 @@ function speedtest_exec_command
     printf "%d" "$TOTAL"    # and print the returned value $TOTAL
 }
 
+# This is the main function and takes 3 arguments:
+# - The name of the Student's program
+# - The name of the original Unix program
+# - The arguments to pass to each program on execution
 function speedtest
 {
     local PROG1=$1
     local PROG2=$2
     local ARGUMENTS=$3
 
+    # Call the 'speedtest_exec_command' with the 1st program
+    # and save the result in a variable $RET1
     echo "RUNNING: '$PROG1 $ARGUMENTS'"
     local RET1=`speedtest_exec_command "$PROG1 $ARGUMENTS"`
     echo "Total of lines: $RET1"
 
+    # Call the 'speedtest_exec_command' with the 2nd program
+    # and save the result in a variable $RET2
     echo "RUNNING: '$PROG2 $ARGUMENTS'"
     local RET2=`speedtest_exec_command "$PROG2 $ARGUMENTS"`
     echo "Total of lines: $RET2"
 
+    # Calculate the ratio between $RET1 and $RET2 and print it
     local RATIO
     (( RATIO = $RET1 * 100 / $RET2 ))
     echo "\nRatio: $RATIO%"
 }
 
-speedtest "ls" "ls" "-R /Applications"
+# Call the speedtest (e.g: compare 'ft_ls' and 'ls')
+speedtest "ft_ls" "ls" "-1R /"
 ```
