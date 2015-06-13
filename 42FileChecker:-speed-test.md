@@ -98,8 +98,15 @@ cat * 2>&1 1>$LOGFILE   # Invalid order of redirections!
 ##### <a name="tip2"></a>Count the number of lines of a file
 
 ```bash
+declare FILENAME=42FileChecker.sh
+
+cat $FILENAME                               # Read the file
+cat $FILENAME | wc -l                       # Display the number of lines
+cat $FILENAME | wc -l | sed 's/[^0-9]*//g'  # Keep only the numeric value
+
+# Now save the result in a numeric variable $TOTAL
 declare -i TOTAL
-TOTAL=$(cat $LOGFILE | wc -l | sed 's/[^0-9]*//g')
+TOTAL=$(cat $FILENAME | wc -l | sed 's/[^0-9]*//g')
 echo "Number of lines: $TOTAL"
 ```
 
