@@ -1,0 +1,61 @@
+42FileChecker features a speedtest. Here is how it works!
+Note: This is not a reliable test ;-)
+
+***
+
+### <a name="code"></a>Sample code
+
+```bash
+# This function executes a command and returns the number of lines written
+# It returns -1 if the program has failed or terminated in less than $TIMEOUT
+function speedtest_exec_command
+{
+    local COMMAND=$1              # The program and its arguments
+    local TIMEOUT=30              # Duration of execution of the test
+    local LOGFILE=.tmp_speedtest  # Temporary file to save outputs
+    local TOTAL                   # Value to return
+
+    # Execute the command, redirect outputs, send it to background and get PID
+    ($COMMAND 1>$LOGFILE 2>&1) &
+    local PID=$!
+
+    # Wait for the duration and check if the process is still running
+    sleep $TIMEOUT
+    if [ ! -z "$(ps a | awk '{print $1}' | grep $PID)" ]
+    then
+        # If yes, stop the process...
+        kill $PID
+        wait $! 2>/dev/null
+
+        # ...and count the number of lines written in the temporary file
+        TOTAL=$(cat $LOGFILE | wc -l | sed 's/[^0-9]*//g')
+    else
+        # If not, the program has failed running the minimum duration for the test
+        TOTAL=-1
+    fi
+
+    rm -f $LOGFILE          # Remove the temporary file
+    printf "%d" "$TOTAL"    # and print the returned value $TOTAL
+}
+
+function speedtest
+{
+    local PROG1=$1
+    local PROG2=$2
+    local ARGUMENTS=$3
+
+    echo "RUNNING: '$PROG1 $ARGUMENTS'"
+    local RET1=`speedtest_exec_command "$PROG1 $ARGUMENTS"`
+    echo "Total of lines: $RET1"
+
+    echo "RUNNING: '$PROG2 $ARGUMENTS'"
+    local RET2=`speedtest_exec_command "$PROG2 $ARGUMENTS"`
+    echo "Total of lines: $RET2"
+
+    local RATIO
+    (( RATIO = $RET1 * 100 / $RET2 ))
+    echo "\nRatio: $RATIO%"
+}
+
+speedtest "ls" "ls" "-R /Applications"
+```
