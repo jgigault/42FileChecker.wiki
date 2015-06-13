@@ -84,13 +84,13 @@ declare LOGFILE_STDERR=.standard_error
 # Redirect STDOUT and STDERR to distincts files
 cat * 1>$LOGFILE_STDOUT 2>$LOGFILE_STDERR
 
-declare LOGFILE_OUTPUTS=.outputs
+declare LOGFILE=.outputs
 
 # Redirect STDOUT and STDERR to the same file
-cat * 1>$LOGFILE_OUTPUTS 2>&1   # '&1' means 'to where the stream #1 is going'
-cat * 2>$LOGFILE_OUTPUTS 1>&2   # The same result but inverted
+cat * 1>$LOGFILE 2>&1   # '&1' means 'to where the stream #1 is going'
+cat * 2>$LOGFILE 1>&2   # The same result but inverted
 
-cat * 2>&1 1>$LOGFILE_OUTPUTS   # Invalid order of redirections!
+cat * 2>&1 1>$LOGFILE   # Invalid order of redirections!
 ```
 
 ***
