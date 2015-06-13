@@ -81,7 +81,7 @@ speedtest "ft_ls" "ls" "-1R /"
 declare LOGFILE_STDOUT=.standard_output
 declare LOGFILE_STDERR=.standard_error
 
-# Redirect STDOUT and STDERR to distincts files
+# Redirect STDOUT and STDERR to distinct files
 cat * 1>$LOGFILE_STDOUT 2>$LOGFILE_STDERR
 
 declare LOGFILE=.outputs
@@ -97,6 +97,23 @@ cat * 2>&1 1>$LOGFILE   # Invalid order of redirections!
 
 ##### <a name="tip2"></a>Count the number of lines of a file
 
+```bash
+declare -i TOTAL
+TOTAL=$(cat $LOGFILE | wc -l | sed 's/[^0-9]*//g')
+echo "Number of lines: $TOTAL"
+```
+
 ***
 
 ##### <a name="tip3"></a>Execute a command and save its result in a variable
+
+```bash
+function print_something
+{
+    printf "%s" "$1"
+}
+
+declare RETURN
+RETURN=$(print_something "This is an argument")
+RETURN=`print_something "This is an argument"`
+```
