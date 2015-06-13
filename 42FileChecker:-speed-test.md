@@ -5,7 +5,7 @@
 ### <a name="code"></a>Sample code
 
 ```bash
-# This function executes a command and returns the number of lines of output
+# This function executes a command and returns the number of lines ouputted
 # Returns -1 if the program has failed or terminated in less than $TIMEOUT
 function speedtest_exec_command
 {
