@@ -77,6 +77,22 @@ speedtest "ft_ls" "ls" "-1R /"
 
 ##### <a name="tip1"></a>Redirect outputs of a command line
 
+```bash
+declare LOGFILE_STDOUT=.standard_output
+declare LOGFILE_STDERR=.standard_error
+
+# Redirect STDOUT and STDERR to distincts files
+cat * 1>$LOGFILE_STDOUT 2>$LOGFILE_STDERR
+
+declare LOGFILE_OUTPUTS=.outputs
+
+# Redirect STDOUT and STDERR to the same file
+cat * 1>$LOGFILE_OUTPUTS 2>&1   # '&1' means 'to where the stream #1 is going'
+cat * 2>$LOGFILE_OUTPUTS 1>&2   # The same result but inverted
+
+cat * 2>&1 1>$LOGFILE_OUTPUTS   # Invalid order of redirections!
+```
+
 ***
 
 ##### <a name="tip2"></a>Count the number of lines of a file
