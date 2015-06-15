@@ -150,6 +150,31 @@ declare MY_VAR=$(cat "./path/to/the/file")  # Using $(...)
 
 ##### <a name="tip3"></a>Find a string in a file using awk
 
+```bash
+declare TEXT=$(cat "./path/to/the/file")
+
+echo "$TEXT"
+
+echo "$TEXT" | awk '$0 ~ /^begin/ {print $0}'
+echo "$TEXT" | awk '$0 ~ /end$/ {print $0}'
+
+echo "$TEXT" | awk '$0 ~ /word[\t]/ {print $0}'
+echo "$TEXT" | awk '$0 ~ /[\t]word/ {print $0}'
+
+echo "$TEXT" | awk '$0 ~ /word[\t]*/ {print $0}'
+echo "$TEXT" | awk '$0 ~ /[\t]*word/ {print $0}'
+
+echo "$TEXT" | awk '$0 ~ /word[\t ]*/ {print $0}'
+echo "$TEXT" | awk '$0 ~ /[\t ]*word/ {print $0}'
+```
+
 ***
 
 ##### <a name="tip4"></a>Get inode of a file
+
+```bash
+declare MY_FILE="./path/to/the/file"
+
+ls -i "$MY_FILE"                     # Use 'ls' to get inode
+ls -i "$MY_FILE" | awk '{print $1}'  # Use awk to keep the 1st column only
+```
