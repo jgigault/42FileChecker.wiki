@@ -155,8 +155,11 @@ declare TEXT=$(cat "./path/to/the/file")
 
 echo "$TEXT"
 
-echo "$TEXT" | awk '$0 ~ /^begin/ {print $0}'
-echo "$TEXT" | awk '$0 ~ /end$/ {print $0}'
+echo "$TEXT" | awk '$0 ~ /word/ {print $0}'
+
+echo "$TEXT" | awk '$0 ~ /^word/ {print $0}'
+echo "$TEXT" | awk '$0 ~ /word$/ {print $0}'
+echo "$TEXT" | awk '$0 ~ /^word$/ {print $0}'
 
 echo "$TEXT" | awk '$0 ~ /word[\t]/ {print $0}'
 echo "$TEXT" | awk '$0 ~ /[\t]word/ {print $0}'
@@ -166,6 +169,8 @@ echo "$TEXT" | awk '$0 ~ /[\t]*word/ {print $0}'
 
 echo "$TEXT" | awk '$0 ~ /word[\t ]*/ {print $0}'
 echo "$TEXT" | awk '$0 ~ /[\t ]*word/ {print $0}'
+
+echo "$TEXT" | awk '$0 ~ /word/ {print "1"; exit} END {print "0"}'
 ```
 
 ***
