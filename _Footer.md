@@ -27,7 +27,8 @@
     - [Tip: Check if a process ID has terminated](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-animated-spinner-with-a-time-out#tip2)
     - [Tip: Move the first character to the end of a string](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-animated-spinner-with-a-time-out#tip3)
 * 42FileChecker: static var test
-* 42FileChecker: makefile test
+* [**42FileChecker: makefile test**](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-makefile-test)
+    - [Sample code](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-makefile-test#code)
 * 42FileChecker: forbidden functions test
 * 42FileChecker: leaks test
 * [**42FileChecker: speed test**](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-speed-test)
