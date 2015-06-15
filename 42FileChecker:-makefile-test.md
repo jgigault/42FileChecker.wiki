@@ -121,9 +121,30 @@ makefile_checker "." "test.a"
 
 ##### <a name="tip1"></a>Check if a file or a directory exists
 
+```bash
+declare FILENAME=./Makefile    # Declare a variable containing the filename
+if [ -f "$FILENAME" ]          # Use the file test '-f'
+then
+    echo "$FILENAME exists"    # On succes, the file exists
+fi
+
+declare DIRECTORY=./includes   # Declare a variable containing the dirname
+if [ -d "$DIRECTORY" ]         # Use the directory test '-d'
+then
+    echo "$DIRECTORY exists"   # On succes, the directory exists
+fi
+```
+
+More primaries test here: [Bash Beginners Guide](http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html)
+
 ***
 
 ##### <a name="tip2"></a>Read a whole file into a variable
+
+```bash
+declare MY_VAR=`cat "./path/to/the/file"`   # Using '\`...\`'
+declare MY_VAR=$(cat "./path/to/the/file")  # Using '$(...)'
+```
 
 ***
 
