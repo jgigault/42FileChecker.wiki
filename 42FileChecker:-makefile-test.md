@@ -11,15 +11,15 @@ function makefile_checker
 	local MK_PATH=$1      # 1st argument: Working directory
 	local MK_BINARY=$2    # 2nd argument: Name of the binary to be compiled
 
-	# Is a file named 'Makefile' existing in the working directory?
+	# Does a file named 'Makefile' exist in the working directory?
 	if [ ! -f "$MK_PATH/Makefile" ]
 	then
 		echo "Makefile not found"
 		return
 	fi
 
-	# Read the 'Makefile' and save it in a temporary variable $MK_CAT
-	local MK_CAT=`cat "$MK_PATH/Makefile"`
+	# Read the 'Makefile' and save it into a temporary variable $MK_CAT
+ 	local MK_CAT=`cat "$MK_PATH/Makefile"`
 	local TEST
 
 	# Check if a rule named 'all:' does exist
@@ -33,7 +33,7 @@ function makefile_checker
 	# Check if a rule named 'clean:' does exist
 	TEST=$(echo "$MK_CAT" | awk '$0 ~ /^clean[\t ]*:/ {print}')
 	if [ "$TEST" == "" ]
-	then
+        then
 		echo "Missing rule: 'clean'"
 		return
 	fi
@@ -69,7 +69,7 @@ function makefile_checker
 	make -C "$MK_PATH" all 1>/dev/null 2>&1
 	if [ ! -f "$MK_PATH/$MK_BINARY" ]
 	then
-		echo "Failing rule: 'all' is not compiling the binary"
+		echo "Failing rule: 'all' does not compile the binary"
 		return
 	fi
 
@@ -77,7 +77,7 @@ function makefile_checker
 	make -C "$MK_PATH" clean 1>/dev/null 2>&1
 	if [ ! -z "$(ls -1 "$MK_PATH" | awk '$0 ~ /\.o$/ {print}')" ]
 	then
-		echo "Failing rule: 'clean' is not removing the objects"
+		echo "Failing rule: 'clean' does not remove the objects"
 		return
 	fi
 
@@ -85,7 +85,7 @@ function makefile_checker
 	make -C "$MK_PATH" fclean 1>/dev/null 2>&1
 	if [ -f "$MK_PATH/$MK_BINARY" ]
 	then
-		echo "Failing rule: 'fclean' is not removing the binary"
+		echo "Failing rule: 'fclean' does not remove the binary"
 		return
 	fi
 
@@ -112,3 +112,23 @@ function makefile_checker
 # 2nd: The name of the binary to be compiled
 makefile_checker "." "test.a"
 ```
+
+***
+
+### Tips
+
+***
+
+##### <a name="tip1"></a>Check if a file or a directory exists
+
+***
+
+##### <a name="tip2"></a>Read a whole file into a variable
+
+***
+
+##### <a name="tip3"></a>Find a string in a file using awk
+
+***
+
+##### <a name="tip4"></a>Get inode of a file
