@@ -2,7 +2,7 @@
 
 ***
 
-### Sample code
+### <a name="code"></a>Sample code
 
 ```bash
 # Declare a function that takes 2 arguments
