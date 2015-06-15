@@ -1,4 +1,4 @@
-42FileChecker features a test that checks the rules of a Makefile (Which rule is missing and which rule is failing), here is a sample code and tips.
+42FileChecker features a test that checks the rules of a Makefile (Which rule is missing and which rule is failing), here are a sample code and its tips.
 
 ***
 
