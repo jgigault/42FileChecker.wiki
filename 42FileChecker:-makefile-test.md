@@ -142,8 +142,8 @@ More primaries test here: [Bash Beginners Guide](http://tldp.org/LDP/Bash-Beginn
 ##### <a name="tip2"></a>Read a whole file into a variable
 
 ```bash
-declare MY_VAR=`cat "./path/to/the/file"`   # Using '`...`'
-declare MY_VAR=$(cat "./path/to/the/file")  # Using '$(...)'
+declare MY_VAR=`cat "./path/to/the/file"`   # Using `...`
+declare MY_VAR=$(cat "./path/to/the/file")  # Using $(...)
 ```
 
 ***
