@@ -93,7 +93,7 @@ function makefile_checker
 	# 1. Get inode value of the binary after running 'make all'
 	make -C "$MK_PATH" all 1>/dev/null 2>&1
 	local TEST1=$(ls -i "$MK_PATH/$MK_BINARY")
-	# 2. Get inode value of the binary after running 'make all'
+	# 2. Get inode value of the binary after running 'make re'
 	make -C "$MK_PATH" re 1>/dev/null 2>&1
 	local TEST2=$(ls -i "$MK_PATH/$MK_BINARY" 2>/dev/null)
 	# 3. When the two inode values are identical, the rule 're' has failed
