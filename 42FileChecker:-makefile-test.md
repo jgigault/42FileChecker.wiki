@@ -150,7 +150,7 @@ declare MY_VAR=$(cat "./path/to/the/file")  # Using $(...)
 
 ##### <a name="tip3"></a>Find a string in a file using awk
 
-Awk reads a file descriptor one line at a time. For each line, called **records**, awk interprets one or more blocks of code surrounded by braces `{...}`. A block of code may have a prefixed condition. Awk split each records into fields, or columns, according to the <space> character by default:
+Awk reads a file descriptor one line at a time. For each line, called **records**, awk interprets one or more blocks of code surrounded by braces `{...}`. A block of code may have a prefixed condition. Awk split each records into **fields**, or columns, according to the <space> character by default:
 
 ```awk
 {print}
