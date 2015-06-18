@@ -150,10 +150,31 @@ declare MY_VAR=$(cat "./path/to/the/file")  # Using $(...)
 
 ##### <a name="tip3"></a>Find a string in a file using awk
 
+Awk reads a file descriptor one line at a time. For each line, called **records**, awk interprets one or more blocks of code surrounded by braces `{...}`. A block of code may have a prefixed condition. Awk split each records into fields, or columns, according to the <space> character by default:
+
+```awk
+{print}
+{print $0}
+{print $0} {print $0}
+$0 == "word" {print $0}
+$1 == "word" {print $0}
+$1 == "word" {print $1}
+$1 == "word1" {print "Wonderful"} $1 == "word2" {print "Impressive"}
+$0 ~ /word/ {print $0}
+```
+
+An awk script can be applied either to a file or to the standard entry:
+
+```bash
+cat "path/to/the/file" | awk '<AWK SCRIPT>'  # Using 'cat' and a pipe
+awk '<AWK SCRIPT>' "path/to/the/file"        # Using the file path as an argument
+```
+
+For greater readability, the following examples use the santard entry and the file is read into a variable $TEXT:
+
 ```bash
 declare TEXT=$(cat "./path/to/the/file")
 
-echo "$TEXT"
 
 echo "$TEXT" | awk '$0 ~ /word/ {print $0}'
 
