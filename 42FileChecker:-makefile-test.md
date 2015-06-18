@@ -182,4 +182,7 @@ declare MY_FILE="./path/to/the/file"
 
 ls -i "$MY_FILE"                     # Use 'ls' to get inode
 ls -i "$MY_FILE" | awk '{print $1}'  # Use awk to keep the 1st column only
+
+# Save the result in a variable
+declare MY_VAR=$(ls -i "$MY_FILE" | awk '{print $1}')
 ```
