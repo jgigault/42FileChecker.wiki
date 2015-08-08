@@ -106,11 +106,12 @@ The first idea is to send a process to the background by using the symbol `&` at
 
 ```bash
 ft_ls -R /            # This process is executed normally
-echo "The script has been waiting for it to terminate"
+echo "This line is printed after the preceding command has terminated"
 
 (ft_ls -R /) &        # This process is sent to background
 echo "The PID of the background process is: $!"
 echo "The script does immediately continue its execution"
+echo "This line appears immediately!"
 ```
 
 The `ps` utility (process status) enables you to see the list of processes that are currently running. If you know the PID (process ID) of a process, you can parse the `ps` result and check if it is still running, as following:
