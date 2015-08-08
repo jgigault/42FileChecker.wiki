@@ -170,28 +170,44 @@ cat "path/to/the/file" | awk '<AWK SCRIPT>'  # Using 'cat' and a pipe
 awk '<AWK SCRIPT>' "path/to/the/file"        # Using the file path as an argument
 ```
 
-For greater readability, the following examples use the santard entry and the file is read into a variable $TEXT:
+For greater readability of the following examples, the file is first read into a variable "$TEXT" which is sent within the standard entry to awk:
 
 ```bash
 declare TEXT=$(cat "./path/to/the/file")
 
-
 echo "$TEXT" | awk '$0 ~ /word/ {print $0}'
+# Find every lines that contain the term 'word'
 
 echo "$TEXT" | awk '$0 ~ /^word/ {print $0}'
-echo "$TEXT" | awk '$0 ~ /word$/ {print $0}'
-echo "$TEXT" | awk '$0 ~ /^word$/ {print $0}'
+# Find every lines that begin with the term 'word'
 
-echo "$TEXT" | awk '$0 ~ /word[\t]/ {print $0}'
+echo "$TEXT" | awk '$0 ~ /word$/ {print $0}'
+# Find every lines that end with the term 'word'
+
+echo "$TEXT" | awk '$0 ~ /^word$/ {print $0}'
+# Find every lines that strictly contain the term 'word'
+
+echo "$TEXT" | awk '$0 ~ /word\t/ {print $0}'
+# Find every lines that contain the term 'word' followed by a tab
+
 echo "$TEXT" | awk '$0 ~ /[\t]word/ {print $0}'
+# Find every lines that contain the term 'word' prefixed by a tab
+
+echo "$TEXT" | awk '$0 ~ /word[\t]?/ {print $0}'
+# Find every lines that contain the term 'word' followed by zero or one tab
+
+echo "$TEXT" | awk '$0 ~ /word[\t]+/ {print $0}'
+# Find every lines that contain the term 'word' followed by one or more tabs
 
 echo "$TEXT" | awk '$0 ~ /word[\t]*/ {print $0}'
-echo "$TEXT" | awk '$0 ~ /[\t]*word/ {print $0}'
+# Find every lines that contain the term 'word' followed by zero, one or more tabs
 
-echo "$TEXT" | awk '$0 ~ /word[\t ]*/ {print $0}'
-echo "$TEXT" | awk '$0 ~ /[\t ]*word/ {print $0}'
+echo "$TEXT" | awk '$0 ~ /word[\t ]/ {print $0}'
+# Find every lines that contain the term 'word' followed by either a space or a tab
 
-echo "$TEXT" | awk '$0 ~ /word/ {print "1"; exit} END {print "0"}'
+echo "$TEXT" | awk '$0 ~ /word/ {print "true"; exit} END {print "false"}'
+# Find a line that contains the term 'word', print "true" and stop searching if a line exists
+# If not, the block of code prefixed by END is executed and print "false"
 ```
 
 ***
