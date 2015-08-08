@@ -209,9 +209,9 @@ echo "$TEXT" | awk 'BEGIN {print "I found this:"} $0 ~ /word/ {print $0}'
 # At the beginning of the script, print the sentence "If found this:"
 # Then find and print every lines that contain the term 'word'
 
-echo "$TEXT" | awk '$0 ~ /word/ {print $0} END {print "I've read all lines."}'
+echo "$TEXT" | awk '$0 ~ /word/ {print $0} END {print "I have read all lines."}'
 # Print every lines that contain the term 'word'
-# At the end of the script, print the sentence "I've read all lines."
+# At the end of the script, print the sentence "I have read all lines."
 
 echo "$TEXT" | awk '$0 ~ /word/ {print "true"; exit} END {print "false"}'
 # Find a line that contains the term 'word', print "true" and stop searching by exiting the script
