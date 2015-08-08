@@ -156,11 +156,10 @@ Awk reads a file descriptor one line at a time. For each line, called **records*
 {print}
 {print $0}
 {print $0} {print $0}
-$0 == "word" {print $0}
-$1 == "word" {print $0}
-$1 == "word" {print $1}
-$1 == "word1" {print "Wonderful"} $1 == "word2" {print "Impressive"}
-$0 ~ /word/ {print $0}
+$0 == "this is a string" {print $0}
+$0 ~  /this is a string/ {print $0}
+BEGIN {print "START"}              {print $0}  END {print "END OF FILE"}
+BEGIN {print "START"}  $0 ~ /word/ {print $0}  END {print "END OF FILE"}
 ```
 
 An awk script can be applied either to a file or to the standard entry:
