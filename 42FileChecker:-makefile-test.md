@@ -150,7 +150,7 @@ declare MY_VAR=$(cat "./path/to/the/file")  # Using $(...)
 
 ##### <a name="tip3"></a>Find a string in a file using awk
 
-Read [**Bash tools: Awk**](https://github.com/jgigault/42FileChecker/wiki/42FileChecker/Bash-tools:-Awk) to learn more about Awk.
+Read [**Bash tools: Awk**](https://github.com/jgigault/42FileChecker/wiki/Bash-tools:-Awk) to learn more about Awk.
 
 ```bash
 declare TEXT=$(cat "./path/to/the/file")
