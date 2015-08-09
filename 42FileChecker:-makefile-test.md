@@ -157,8 +157,9 @@ declare TEXT=$(cat "./path/to/the/file")
 
 echo "$TEXT" | awk '$0 ~ /word/ {print "true"; exit} END {print "false"}'
 # Find a line that contains the term 'word', 
-# Print "true" and stop searching (exit) if a line is found
-# If any line is found after reading the whole file, do the END block and print "false"
+# -> print "true" and stop searching (exit) if a line is found
+# If any line is found after reading the whole file: 
+# -> do the END block and print "false"
 ```
 
 ***
