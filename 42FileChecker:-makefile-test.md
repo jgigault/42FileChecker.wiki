@@ -150,14 +150,46 @@ declare MY_VAR=$(cat "./path/to/the/file")  # Using $(...)
 
 ##### <a name="tip3"></a>Find a string in a file using awk
 
-Awk reads a file descriptor one line at a time. For each line, called **records**, awk interprets one or more blocks of code surrounded by braces `{...}`. A block of code may have a prefixed condition. Awk split each records into **fields**, or columns, according to the <space> character by default:
+Awk reads a file descriptor one line at a time. For each line, called **records**, awk executes one or more blocks of instructions surrounded by braces `{...}`. The most basic instruction is `print`:
 
 ```awk
-{print}
+{print}               # Print each line on the standard output
+```
+
+Awk splits each **record** into **fields**, or columns, according to a character (the character <space> by default). Each **field** is stored in a positional parameter $1, $2, $3.. where $1 is the first field:
+
+```awk
+{print $1, $2, $3}    # Print the first three fields of each line
+                      # If a line is:    "This is a line from a file"
+                      # Output would be: "This is a"
+```
+
+The positional parameter `$0` contains the entire line, as the following instructions are similar:
+
+```awk
+{print}               # Print each line on the standard output
 {print $0}
-{print $0} {print $0}
+```
+
+Awk may execute several blocks of instructions for each line:
+
+```awk
+{print $0} {print $0} # Print each line twice on the standard output
+```
+
+A block of instructions may have a condition which is prefixed:
+
+```awk
 $0 == "this is a string" {print $0}
+# Print each line that is strictly equal to "this is a string"
+
 $0 ~  /this is a string/ {print $0}
+# Print each line that contains the string "this is a string"
+```
+
+An awk script may have a BEGIN and an END statements. These blocks of instructions are executed before or after reading the file. Use it to declare local variables or to display headings/footers:
+
+```awk
 BEGIN {print "START"}              {print $0}  END {print "END OF FILE"}
 BEGIN {print "START"}  $0 ~ /word/ {print $0}  END {print "END OF FILE"}
 ```
