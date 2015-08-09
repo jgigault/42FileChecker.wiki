@@ -156,7 +156,7 @@ Awk reads a file descriptor one line at a time. For each line, called **records*
 {print}               # Print each line on the standard output
 ```
 
-Awk splits each **record** into **fields**, or columns, according to a character (the character <space> by default). Each **field** is stored in a positional parameter $1, $2, $3.. where $1 is the first field:
+Awk splits each **record** into **fields**, or columns, according to a character (the character `<space>` by default). Each **field** is stored in a positional parameter $1, $2, $3.. where $1 is the first field:
 
 ```awk
 {print $1, $2, $3}    # Print the first three fields of each line
