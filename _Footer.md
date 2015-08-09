@@ -32,6 +32,10 @@
 * 42FileChecker: static var test
 * [**42FileChecker: makefile test**](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-makefile-test)
     - [Sample code](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-makefile-test#code)
+    - [Tip: Check if a file or a directory exists](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-makefile-test#tip1)
+    - [Tip: Read a whole file into a variable](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-makefile-test#tip2)
+    - [Tip: Find a string in a file using awk](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-makefile-test#tip3)
+    - [Tip: Get inode of a file](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-makefile-test#tip4)
 * 42FileChecker: forbidden functions test
 * 42FileChecker: leaks test
 * [**42FileChecker: speed test**](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-speed-test)
