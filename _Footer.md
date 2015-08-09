@@ -14,7 +14,10 @@
     - [3. Arguments of a function](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Functions#part3)
     - [4. Passing an array as argument](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Functions#part4)
 * Bash builtin commands
-* Bash tools: Grep, Awk, Sed, Cat
+* [**Bash tools: Awk**](https://github.com/jgigault/42FileChecker/wiki/Bash-tools:-Awk)
+* Bash tools: Cat
+* Bash tools: Grep
+* Bash tools: Sed
 * 42FileChecker: auto-update (git tool)
 * [**42FileChecker: interactive menu**](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-interactive-menu)
     - [Sample code](https://github.com/jgigault/42FileChecker/wiki/42FileChecker:-interactive-menu#code)
