@@ -1,3 +1,10 @@
+An awk script can be applied either to a file or to the standard entry:
+
+```bash
+cat "path/to/the/file" | awk '<AWK SCRIPT>'  # Using 'cat' and a pipe
+awk '<AWK SCRIPT>' "path/to/the/file"        # Using the file path as an argument
+```
+
 Awk reads a file descriptor one line at a time. For each line, called **records**, awk executes one or more blocks of instructions surrounded by braces `{...}`. The most basic instruction is `print`:
 
 ```awk
@@ -42,14 +49,7 @@ BEGIN {print "START"}              {print $0}  END {print "END OF FILE"}
 BEGIN {print "START"}  $0 ~ /word/ {print $0}  END {print "END OF FILE"}
 ```
 
-An awk script can be applied either to a file or to the standard entry:
-
-```bash
-cat "path/to/the/file" | awk '<AWK SCRIPT>'  # Using 'cat' and a pipe
-awk '<AWK SCRIPT>' "path/to/the/file"        # Using the file path as an argument
-```
-
-For greater readability of the following examples, the file is first read into a variable "$TEXT" which is sent within the standard entry to awk:
+For greater readability in the following examples, the file is first read into a variable "$TEXT" which is sent within the standard entry to awk:
 
 ```bash
 declare TEXT=$(cat "./path/to/the/file")
