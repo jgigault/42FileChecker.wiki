@@ -36,6 +36,13 @@ or
 ./AWK_SCRIPT.awk "path/to/a/file/to/scan"
 ```
 
+And the file AWK_SCRIPT.awk should looks like this:
+
+```awk
+#!/bin/awk -f
+<AWK SCRIPT>
+```
+
 ***
 
 #### <a name="part2"></a>2. How works AWK
