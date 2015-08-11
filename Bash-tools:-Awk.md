@@ -20,7 +20,9 @@ When an awk script becomes complexe and long, put it in a file (e.g. AWK_SCRIPT.
 
 ```bash
 cat "path/to/a/file/to/scan" | awk -f AWK_SCRIPT.awk
-# or
+```
+or
+```bash
 awk -f AWK_SCRIPT.awk "path/to/a/file/to/scan"
 ```
 
@@ -28,7 +30,9 @@ Finally, you can add a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) a
 
 ```bash
 cat "path/to/a/file/to/scan" | ./AWK_SCRIPT.awk
-# or
+```
+or
+```bash
 ./AWK_SCRIPT.awk "path/to/a/file/to/scan"
 ```
 
