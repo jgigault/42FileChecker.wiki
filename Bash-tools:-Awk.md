@@ -101,7 +101,13 @@ _To be written..._
 
 ***
 
-#### <a name="part4"></a>4. Simple AWK examples
+#### <a name="part4"></a>4. BEGIN and END statements
+
+_To be written..._
+
+***
+
+#### <a name="part5"></a>5. Simple AWK examples
 
 For greater readability in the following examples, the file is first read into a variable "$TEXT" which is sent within the standard entry to awk:
 
