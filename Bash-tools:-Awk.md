@@ -1,10 +1,40 @@
-An awk script can be applied either to a file or to the standard entry:
+AWK is an interpreted programming language designed for text processing and typically used as a data extraction and reporting tool. It is a standard feature of most Unix-like operating systems. (Source: [Wikipedia](https://en.wikipedia.org/wiki/AWK))
+
+***
+
+#### <a name="part1"></a>1. How to use AWK
+
+An awk script can be used in several ways. It is commonly used right inside a command-line as following:
 
 ```bash
-cat "path/to/the/file" | awk '<AWK SCRIPT>'  # Using 'cat' and a pipe
-awk '<AWK SCRIPT>' "path/to/the/file"        # Using the file path 
-                                             # as the third argument
+cat "path/to/a/file/to/scan" | awk '<AWK SCRIPT>' > ./output_file
 ```
+
+The same result by placing the file path as an argument:
+
+```bash
+awk '<AWK SCRIPT>' "path/to/a/file/to/scan" > ./output_file
+```
+
+When an awk script becomes complexe and long, put it in a file (e.g. AWK_SCRIPT.awk) and call `awk` with the option `-f`:
+
+```bash
+cat "path/to/a/file/to/scan" | awk -f AWK_SCRIPT.awk
+# or
+awk -f AWK_SCRIPT.awk "path/to/a/file/to/scan"
+```
+
+Finally, you can add a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) at the beginning of the script on the very first line (`#!/bin/awk -f`) and use the your script (e.g. AWK_SCRIPT.awk) as a binary:
+
+```bash
+cat "path/to/a/file/to/scan" | ./AWK_SCRIPT.awk
+# or
+./AWK_SCRIPT.awk "path/to/a/file/to/scan"
+```
+
+***
+
+#### <a name="part2"></a>2. How works AWK
 
 Awk reads a file descriptor one line at a time. For each line, called **records**, awk executes one or more blocks of instructions surrounded by braces `{...}`. The most basic instruction is `print`:
 
@@ -51,6 +81,10 @@ BEGIN {print "START"}  {print $0}  END {print "END OF FILE"}
 #               [Lines of the file]
 #               END OF FILE
 ```
+
+***
+
+#### <a name="part3"></a>3. Some examples
 
 For greater readability in the following examples, the file is first read into a variable "$TEXT" which is sent within the standard entry to awk:
 
