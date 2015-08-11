@@ -36,7 +36,7 @@ or
 ./AWK_SCRIPT.awk "path/to/a/file/to/scan"
 ```
 
-And the file AWK_SCRIPT.awk should looks like this:
+And the file AWK_SCRIPT.awk should look like this:
 
 ```awk
 #!/bin/awk -f
