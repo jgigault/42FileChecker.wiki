@@ -19,21 +19,21 @@ awk '<AWK SCRIPT>' "path/to/a/file/to/scan" > ./output_file
 When an awk script becomes complexe and long, put it in a file (e.g. AWK_SCRIPT.awk) and call `awk` with the option `-f`:
 
 ```bash
-cat "path/to/a/file/to/scan" | awk -f AWK_SCRIPT.awk
+cat "path/to/a/file/to/scan" | awk -f AWK_SCRIPT.awk > ./output_file
 ```
 or
 ```bash
-awk -f AWK_SCRIPT.awk "path/to/a/file/to/scan"
+awk -f AWK_SCRIPT.awk "path/to/a/file/to/scan" > ./output_file
 ```
 
-Finally, you can add a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) at the beginning of the script on the very first line (`#!/bin/awk -f`) and use the your script (e.g. AWK_SCRIPT.awk) as a binary:
+Finally, you can add a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) at the beginning of the file on the very first line (`#!/bin/awk -f`) and use the your script (e.g. AWK_SCRIPT.awk) as a binary:
 
 ```bash
-cat "path/to/a/file/to/scan" | ./AWK_SCRIPT.awk
+cat "path/to/a/file/to/scan" | ./AWK_SCRIPT.awk > ./output_file
 ```
 or
 ```bash
-./AWK_SCRIPT.awk "path/to/a/file/to/scan"
+./AWK_SCRIPT.awk "path/to/a/file/to/scan" > ./output_file
 ```
 
 And the file AWK_SCRIPT.awk should look like this:
