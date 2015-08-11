@@ -35,7 +35,7 @@
     - [Tip: Move the first character to the end of a string](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Animated-spinner-with-a-time-out#tip3)
 * Bash sample code: static var test
 * [**Bash sample code: Check the basic rules of a makefile**](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Check-the-basic-rules-of-a-makefile)
-    - [Sample code](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-makefile-test#code)
+    - [Sample code](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Check-the-basic-rules-of-a-makefile#code)
     - [Tip: Check if a file or a directory exists](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Check-the-basic-rules-of-a-makefile#tip1)
     - [Tip: Read a whole file into a variable](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Check-the-basic-rules-of-a-makefile#tip2)
     - [Tip: Find a string in a file using awk](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Check-the-basic-rules-of-a-makefile#tip3)
