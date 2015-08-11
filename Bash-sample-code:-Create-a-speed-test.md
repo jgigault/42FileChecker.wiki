@@ -1,4 +1,4 @@
-42FileChecker features a speedtest for comparing two programs, here is how it works! (Note: This is not a reliable test)
+42FileChecker features a speedtest to compare two programs or functions. This test is based on the number of outputted lines, and strictly requires that the two programs works exactly the same way! Here is how it works! (Note: This is not a reliable test ;-) )
 
 ***
 
