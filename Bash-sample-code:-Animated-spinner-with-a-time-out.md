@@ -154,7 +154,7 @@ Bash programming offers you a multitude of parameters for manipulating and/or ex
 * %\<pattern> removes the shortest match from the end
 * %%\<pattern> removes the longest match from the end
 
-The symbol `?` in a pattern means "Any one character", so that the substitution `#?` means "Remove one character from the beginning of the string":
+The symbol `?` inside a pattern means "Any one character", so that the substitution `#?` means "Remove one character from the beginning of the string":
 
 ```bash
 declare MY_STRING="ABCDEF"
