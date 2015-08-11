@@ -84,7 +84,7 @@ BEGIN {print "START"}  {print $0}  END {print "END OF FILE"}
 
 ***
 
-#### <a name="part3"></a>3. Some examples
+#### <a name="part3"></a>3. Simple AWK examples
 
 For greater readability in the following examples, the file is first read into a variable "$TEXT" which is sent within the standard entry to awk:
 
