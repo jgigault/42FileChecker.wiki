@@ -18,7 +18,8 @@
     - [1. How to use AWK](https://github.com/jgigault/42FileChecker/wiki/Bash-tools:-Awk#part1)
     - [2. How works AWK](https://github.com/jgigault/42FileChecker/wiki/Bash-tools:-Awk#part2)
     - [3. AWK built-in variables](https://github.com/jgigault/42FileChecker/wiki/Bash-tools:-Awk#part3)
-    - [4. Simple AWK examples](https://github.com/jgigault/42FileChecker/wiki/Bash-tools:-Awk#part4)
+    - [4. BEGIN and END statements](https://github.com/jgigault/42FileChecker/wiki/Bash-tools:-Awk#part4)
+    - [4. Simple AWK examples](https://github.com/jgigault/42FileChecker/wiki/Bash-tools:-Awk#part5)
 * Bash tools: Cat
 * Bash tools: Grep
 * Bash tools: Sed
