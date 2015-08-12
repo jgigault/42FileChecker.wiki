@@ -71,9 +71,13 @@ You can use a set of **special symbols** to make some special substitutions:
 MY_VAR="42FileChecker"
 MY_SECOND_VAR="MY_VAR"
 
-echo "${#MY_VAR}"        # string length --> returns 13
-echo "${MY_VAR:2:4}"     # offset and length, returns 4 chars starting at 2 --> returns "File"
-echo "${!MY_SECOND_VAR}" # substitute by referenced name --> returns "42FileChecker"
+echo "${#MY_VAR}"        # string length
+                         # --> returns 13
+echo "${MY_VAR:2:4}"     # offset and length, returns 4 chars starting at 2
+                         # --> returns "File"
+echo "${!MY_SECOND_VAR}" # substitute by referenced name
+                         # --> interpreted as ${MY_VAR}
+                         # --> returns "42FileChecker"
 
 declare -a MY_ARRAY=(val1 val2 val3)
 
