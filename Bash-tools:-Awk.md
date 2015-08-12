@@ -68,6 +68,13 @@ The positional parameter `$0` contains the entire line, as the following instruc
 {print $0}
 ```
 
+Add several instructions by separating them with the symbol `;`:
+
+```awk
+{print $0; print $0} # Print each line twice on the standard output
+
+```
+
 Awk may execute several blocks of instructions for each line:
 
 ```awk
@@ -82,6 +89,14 @@ $0 == "this is a string" {print $0}
 
 $0 ~ /this is a string/ {print $0}
 # Print each line that contains the string "this is a string"
+```
+
+Several blocks of instructions may have their own condition:
+
+```awk
+$0 ~ /42/ {print $0} $0 ~ /42 School/ {print "WOW"} 
+# Print lines that contain the term '42'
+# And then print 'WOW' if the same line contain the term '42 School'
 ```
 
 ***
