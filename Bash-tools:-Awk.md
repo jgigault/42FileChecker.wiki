@@ -80,17 +80,8 @@ A block of instructions may have a condition which is prefixed:
 $0 == "this is a string" {print $0}
 # Print each line that is strictly equal to "this is a string"
 
-$0 ~  /this is a string/ {print $0}
+$0 ~ /this is a string/ {print $0}
 # Print each line that contains the string "this is a string"
-```
-
-An awk script may have a BEGIN and an END statements. These blocks of instructions are executed before or after reading the file. Use it to declare local variables or to display headings/footers:
-
-```awk
-BEGIN {print "START"}  {print $0}  END {print "END OF FILE"}
-# Will output:  START
-#               [Lines of the file]
-#               END OF FILE
 ```
 
 ***
@@ -102,6 +93,15 @@ _To be written..._
 ***
 
 #### <a name="part4"></a>4. BEGIN and END statements
+
+An awk script may have a BEGIN and an END statements. These blocks of instructions are executed before or after reading the file. Use it to declare local variables or to display headings/footers:
+
+```awk
+BEGIN {print "START"}  {print $0}  END {print "END OF FILE"}
+# Will output:  START
+#               [Lines of the file]
+#               END OF FILE
+```
 
 _To be written..._
 
