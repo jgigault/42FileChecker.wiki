@@ -115,44 +115,51 @@ For greater readability in the following examples, the file is first read into a
 declare TEXT=$(cat "./path/to/the/file")
 
 echo "$TEXT" | awk '$0 ~ /word/ {print $0}'
-# Print every lines that contain the term 'word'
+# Print lines that contain the term 'word'
 
 echo "$TEXT" | awk '$0 ~ /^word/ {print $0}'
-# Print every lines that begin with the term 'word'
+# Print lines that begin with the term 'word'
 
 echo "$TEXT" | awk '$0 ~ /word$/ {print $0}'
-# Print every lines that end with the term 'word'
+# Print lines that end with the term 'word'
 
 echo "$TEXT" | awk '$0 ~ /^word$/ {print $0}'
-# Print every lines that strictly contain the term 'word'
+# Print lines that strictly contain the term 'word'
 
 echo "$TEXT" | awk '$0 ~ /word\t/ {print $0}'
-# Print every lines that contain the term 'word' followed by a tab
+# Print lines that contain the term 'word' followed by a tab
 
 echo "$TEXT" | awk '$0 ~ /[\t]word/ {print $0}'
-# Print every lines that contain the term 'word' prefixed by a tab
+# Print lines that contain the term 'word' prefixed by a tab
 
 echo "$TEXT" | awk '$0 ~ /word[\t]?/ {print $0}'
-# Print every lines that contain the term 'word' followed by zero or one tab
+# Print lines that contain the term 'word' followed by zero or one tab
 
 echo "$TEXT" | awk '$0 ~ /word[\t]+/ {print $0}'
-# Print every lines that contain the term 'word' followed by one or more tabs
+# Print lines that contain the term 'word' followed by one or more tabs
 
 echo "$TEXT" | awk '$0 ~ /word[\t]*/ {print $0}'
-# Print every lines that contain the term 'word' followed by zero, one or more tabs
+# Print lines that contain the term 'word' followed by 
+# zero, one or more tabs
+
+echo "$TEXT" | awk '$0 ~ /word[\t]{1,2,3}/ {print $0}'
+# Print lines that contain the term 'word' followed by 
+# one, two, or three tabs
 
 echo "$TEXT" | awk '$0 ~ /word[\t ]/ {print $0}'
-# Print every lines that contain the term 'word' followed by either a space or a tab
+# Print lines that contain the term 'word' followed by
+# either a space or a tab
 
 echo "$TEXT" | awk 'BEGIN {print "I found this:"} $0 ~ /word/ {print $0}'
 # At the beginning of the script, print the sentence "If found this:"
-# Then find and print every lines that contain the term 'word'
+# Then find and print lines that contain the term 'word'
 
 echo "$TEXT" | awk '$0 ~ /word/ {print $0} END {print "I have read all."}'
-# Print every lines that contain the term 'word'
+# Print lines that contain the term 'word'
 # At the end of the script, print the sentence "I have read lines."
 
 echo "$TEXT" | awk '$0 ~ /word/ {print "true"; exit} END {print "false"}'
-# Find a line that contains the term 'word', print "true" and stop searching by exiting the script
+# Find a line that contains the term 'word', print "true" and
+# stop searching by exiting the script.
 # If no line is found, the 'END' block is executed and prints "false"
 ```
