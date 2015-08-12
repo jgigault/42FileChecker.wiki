@@ -83,8 +83,11 @@ echo "${!MY_SECOND_VAR}" # substitute by referenced name
 
 declare -a MY_ARRAY=(val1 val2 val3)
 
-echo "${MY_ARRAY[@]}"    # values of the array --> returns "val1 val2 val3"
-echo "${!MY_ARRAY[@]}"   # indexes of the array --> returns "0 1 2"
+echo "${MY_ARRAY[@]}"    # values of the array 
+                         # --> returns "val1 val2 val3"
+
+echo "${!MY_ARRAY[@]}"   # indexes of the array 
+                         # --> returns "0 1 2"
 ```
 
 42FileChecker often use the substitution by referenced name, especially with array typed variables:
