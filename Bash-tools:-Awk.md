@@ -178,3 +178,9 @@ echo "$TEXT" | awk '$0 ~ /word/ {print "true"; exit} END {print "false"}'
 # stop searching by exiting the script.
 # If no line is found, the 'END' block is executed and prints "false"
 ```
+
+***
+
+#### <a name="part6"></a>6. A complete AWK example
+
+_To be written..._
