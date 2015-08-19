@@ -10,11 +10,11 @@ Credits for this tip: [Bash Spinner](http://fitnr.com/showing-a-bash-spinner.htm
 ```bash
 function display_spinner
 {
-    local PID=$1               # 1st argument: PID of the background process
-    local TIMEOUT=$2           # 2st argument: Time out in seconds
+    local PID=$1             # 1st argument: PID of the background process
+    local TIMEOUT=$2         # 2st argument: Time out in seconds
 
-    local DELAY=0.75           # Delay for each frame of the animation
-    local FRAMES='|/-\'        # Each symbol is a frame of the animation
+    local DELAY=0.75         # Delay for each frame of the animation
+    local FRAMES='|/-\'      # Each symbol is a frame of the animation
 
     # Calculate the maximum number of loops (time out)
     local -i MAX_LOOP
