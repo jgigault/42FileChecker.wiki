@@ -1,4 +1,4 @@
-Display an animated spinner until a child process has terminated and check for a time out, like 42FileChecker does.
+Display an animated spinner until a background process has terminated and check for a time out, like 42FileChecker does.
 
 ***
 
@@ -10,7 +10,7 @@ Credits for this tip: [Bash Spinner](http://fitnr.com/showing-a-bash-spinner.htm
 ```bash
 function display_spinner
 {
-    local PID=$1               # 1st argument: PID of the child process
+    local PID=$1               # 1st argument: PID of the background process
     local TIMEOUT=$2           # 2st argument: Time out in seconds
 
     local DELAY=0.75           # Delay for each frame of the animation
@@ -20,11 +20,11 @@ function display_spinner
     local -i MAX_LOOP
     MAX_LOOP=$(awk -v t=$TIMEOUT -v d=$DELAY 'BEGIN {printf "%d", t/d}')
 
-    # Start the loop until the child process has terminated
+    # Start the loop until the background process $PID has terminated
     while [ ! -z "$(ps a | awk '{print $1}' | grep $PID)" ];
     do
         # If the time out has been reached:
-        # kill the child process and exit function
+        # kill the process $PID and exit function
         if [ "$MAX_LOOP" -le 0 ]
         then
             kill $PID            # Call the builtin kill
