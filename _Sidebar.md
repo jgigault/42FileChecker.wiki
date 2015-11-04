@@ -12,7 +12,7 @@
 * [**Bash sample code: Create an interactive menu**](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Create-an-interactive-menu)
 * [**Bash sample code: Animated spinner with a time out**](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Animated-spinner-with-a-time-out)
 * Bash sample code: static var test
-* [**Bash sample code: Check the basic rules of a makefile**]
+* [**Bash sample code: Check the basic rules of a makefile**](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Check-the-basic-rules-of-a-makefile)
 * Bash sample code: forbidden functions test
 * Bash sample code: leaks test
 * [**Bash sample code: Create a speed test**](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Create-a-speed-test)
