@@ -1,20 +1,20 @@
-###### Introduction:
+**Introduction:**
 * [**What is Bash**](https://github.com/jgigault/42FileChecker/wiki/What-is-Bash)
 * [**What is a bash script**](https://github.com/jgigault/42FileChecker/wiki/What-is-a-Bash-script)
 
-###### Bash syntax:
+**Bash syntax:**
 * [**Variables**](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Variables)
 * [**Conditions**](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Conditions)
 * [**Functions**](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Functions)
 
-###### Bash tools:
+**Bash tools:**
 * Builtin commands
 * [**Awk**](https://github.com/jgigault/42FileChecker/wiki/Bash-tools:-Awk)
 * Cat
 * Grep
 * Sed
 
-###### Bash sample codes:
+**Bash sample codes:**
 * Script auto-update (git tool)
 * [**Create an interactive menu**](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Create-an-interactive-menu)
 * [**Animated spinner with a time out**](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Animated-spinner-with-a-time-out)
