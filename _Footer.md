@@ -1,3 +1,4 @@
+##### Wiki Summary:
 * [**What is Bash**](https://github.com/jgigault/42FileChecker/wiki/What-is-Bash)
 * [**What is a bash script**](https://github.com/jgigault/42FileChecker/wiki/What-is-a-Bash-script)
 * [**Bash syntax: Variables**](https://github.com/jgigault/42FileChecker/wiki/Bash-syntax:-Variables)
