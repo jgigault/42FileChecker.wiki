@@ -1,6 +1,3 @@
-Please
-***
-
 ##### 1. Fork
 *(to be written)*
 
@@ -11,7 +8,6 @@ Please
 *(to be written)*
 
 ##### 4. Rebase the Pull Request
-Once you completed a Pull Request, there's often a few dirty commits you made quickly and that you would like to hide (e.g. `ok` or `fix f***ing segfault`)
 *(to be written)*
 
 ##### 5. Merge
