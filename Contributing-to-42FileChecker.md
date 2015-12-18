@@ -18,7 +18,7 @@
 ### Tips
 
 ##### <a name="tip1"></a>Rebasing a Pull Request
-Rebasing consists in rewriting and/or grouping a number of commits, to make them clean or more explicit. Suppose you have these 5 last commits in a branch called `patch-1`:
+Rebasing consists in rewriting and/or grouping a number of commits, to make them clean or more explicit. Suppose you have these 5 last dirty commits in a branch called `patch-1`:
 ```bash
 git log --oneline
 
