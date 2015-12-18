@@ -1,16 +1,13 @@
 ##### 1. Fork
 *(to be written)*
 
-##### 2. Create a new branch from master
+##### 2. Commit and push
 *(to be written)*
 
-##### 3. Push and make a Pull Request
+##### 3. Make a Pull Request
 *(to be written)*
 
-##### 4. Rebase the Pull Request
-*(to be written)*
-
-##### 5. Merge
+##### 4. Pull and rebase the Pull Request
 *(to be written)*
 
 ***
