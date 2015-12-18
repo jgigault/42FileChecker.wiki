@@ -4,7 +4,7 @@
 ##### 2. Create a new branch from master
 *(to be written)*
 
-##### 3. Make a Pull Request
+##### 3. Push and make a Pull Request
 *(to be written)*
 
 ##### 4. Rebase the Pull Request
