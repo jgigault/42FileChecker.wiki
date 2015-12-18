@@ -61,8 +61,12 @@ bug fix: segfault on libft
 
 that commit fixes a bad behavior in libft resulting in a segfault
 ```
-Finally, save and quit the editor, and let git rebasing! When everything is OK, you get a success message:
+Again, save and quit the editor, and let git rebasing! When everything is OK, you get a success message:
 ```
 Successfully rebased and updated refs/heads/patch-1.
 ```
-(Note: Sometimes you will have to resolve conflicts, like with the command `git pull --rebase`) 
+Finally, you must use **force** push to push to your remote branch because you rewrote the History (note the use of the capital :-p). By default, git will refuse your changes because the local branch does not correspond any more with the remote one. Just run:
+```bash
+git push -f HEAD:patch-1
+```
+(Note: Sometimes you could have to resolve conflicts, like with the command `git pull --rebase`... a case that should be part of a full other tip) 
