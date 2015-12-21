@@ -1,4 +1,4 @@
-If you want to fix or to improve the 42FileChecker, follow the guide lines bellow. If you want your own **unit testing framework** to be integrated in the 42FileChecker, just let me know :-)
+If you want to fix or to improve the 42FileChecker, follow the guide lines bellow, or if you want your own unit testing framework to be integrated in the 42FileChecker, just let me know :-)
 
 ##### 1. Fork and clone
 Fork the repository with your account by clicking on the button **Fork** in the top-right corner of the page. Then, clone your freshly forked repository to your machine:
