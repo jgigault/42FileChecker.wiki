@@ -90,4 +90,4 @@ Finally, you must use **force** push to push to your remote branch because you r
 ```bash
 git push -f HEAD:patch-1
 ```
-(Note: Sometimes you could have to resolve conflicts, like with the command `git pull --rebase`... a case that should be part of a full other tip) 
+(Note: Sometimes you would have to resolve conflicts, like when using the command `git pull --rebase`... a case that will be part of a full other tip) 
