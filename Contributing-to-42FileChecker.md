@@ -19,7 +19,7 @@ Go to your repository on Github and click on the green button **New pull request
 A Pull Request allows us to discuss about your changes and to improve them together. You can still commit and push new changes, that will appear in the same Pull Request. You also can [add me as contributor](https://help.github.com/articles/adding-collaborators-to-a-personal-repository/) to your repository to allow me push to your branch.
 
 ##### 4. Pull and rebase the Pull Request
-Once changes are terminated and approved by me, make sure your branch is up to date. Add the original remote repository with a name (e.g.: **jgigault**):
+Once changes are terminated and approved by me, make sure your branch is up to date. Add the original remote repository (choose a name for it, e.g.: **jgigault**):
 ```bash
 git remote add jgigault https://github.com/jgigault/42FileChecker.git
 ```
