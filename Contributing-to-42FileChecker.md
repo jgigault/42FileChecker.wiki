@@ -5,11 +5,11 @@ git clone https://github.com/YOUR-USERNAME/42FileChecker
 ```
 
 ##### 2. Commit and push
-Update code, commit changes and push them:
+Update code, make a review code, commit changes and push them:
 ```bash
-git add -N .       #make sure new files are taken into account during your review
-git add -p         #review your code, say yes (y) or (n) to keep changes for committing
-git commit -m      #give a title (first line) and more info on new lines to commit
+git add -N .     #make sure new files are taken into account during your review
+git add -p       #review your code, type (y)es or (n)o to keep changes for committing
+git commit -m    #give a title (first line) and more info on new lines to commit
 git push origin master
 ```
 
