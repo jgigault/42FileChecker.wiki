@@ -76,7 +76,7 @@ Now, save and quit the editor, a new editor screen is opened with the first comm
 ```
 first commit
 ```
-Edit the message properly (the first line is the title of the commit, you can add more info by adding new lines):
+Edit the message properly (the first line is the title of the commit, you can add more info by adding new lines), e.g.:
 ```
 bug fix: segfault on libft
 
