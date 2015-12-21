@@ -16,7 +16,7 @@ git push origin master
 ##### 3. Make a Pull Request
 Go to your repository on Github and click on the green button **New pull request**. Let the default **base fork: jgigault/42FileChecker** and **base branch: master**, and compare to your freshly pushed branch. Once base and HEAD are both selected, you can preview your changes bellow. Click on the green button **Create pull request**.
 
-A Pull Request allows me and you to discuss about your changes and to improve them together. You can still commit and push new changes, that will appear in the same Pull Request. You also can [add me as contributor](https://help.github.com/articles/adding-collaborators-to-a-personal-repository/) to your repository to allow me push to your branch.
+A Pull Request allows us to discuss about your changes and to improve them together. You can still commit and push new changes, that will appear in the same Pull Request. You also can [add me as contributor](https://help.github.com/articles/adding-collaborators-to-a-personal-repository/) to your repository to allow me push to your branch.
 
 ##### 4. Pull and rebase the Pull Request
 Once changes are terminated and approved by me, make sure your branch is up to date. Add the original remote repository:
