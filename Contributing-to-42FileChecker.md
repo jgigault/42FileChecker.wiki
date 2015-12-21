@@ -8,10 +8,25 @@ git clone https://github.com/YOUR-USERNAME/42FileChecker
 Update code, commit changes and push them (You can create a branch if you prefer).
 
 ##### 3. Make a Pull Request
-Go to your repository on Github and click on the green button **New pull request**. Let the default **base fork: jgigault/42FileChecker** and **base branch: master** and compare to your freshly pushed branch. Once base and HEAD are selected, you can preview your changes bellow. Click on the green button **Create pull request**.
+Go to your repository on Github and click on the green button **New pull request**. Let the default **base fork: jgigault/42FileChecker** and **base branch: master**, and compare to your freshly pushed branch. Once base and HEAD are both selected, you can preview your changes bellow. Click on the green button **Create pull request**.
+
+A Pull Request allows me and you to discuss about your changes and to improve them together. You can still commit and push new changes, that will appear in the same Pull Request. You also can [add me as contributor](https://help.github.com/articles/adding-collaborators-to-a-personal-repository/) to your repository to allow me push to your branch.
 
 ##### 4. Pull and rebase the Pull Request
-*(to be written)*
+Once changes are terminated and approved by me, make sure your branch is up to date. Add the original remote repository:
+```bash
+git remote add jgigault https://github.com/jgigault/42FileChecker.git
+```
+Then, get the latest changes of the 42FileChecker and merge the **master** branch with your local branch:
+```bash
+git fetch jgigault
+git merge jgigault/master
+```
+Once your repository is synced with the original, **rebase** all your commits together (see the tip bellow [Rebasing a Pull Request](https://github.com/jgigault/42FileChecker/wiki/Contributing-to-42FileChecker#tip1)) and push to your repository (you must **force** push if you rebased):
+```bash
+git push -f origin master
+```
+Finally, let me merge with the orginal master branch :-)
 
 ***
 
