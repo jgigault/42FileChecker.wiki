@@ -1,11 +1,14 @@
-##### 1. Fork
-*(to be written)*
+##### 1. Fork and clone
+Fork the repository with your account by clicking on the button **Fork** in the top-right corner of the page. Then, clone your freshly forked repository to your machine:
+```bash
+git clone https://github.com/YOUR-USERNAME/42FileChecker
+```
 
 ##### 2. Commit and push
-*(to be written)*
+Update code, commit changes and push them (You can create a branch if you prefer).
 
 ##### 3. Make a Pull Request
-*(to be written)*
+Go to your repository on Github and click on the green button **New pull request**. Let the default **base fork: jgigault/42FileChecker** and **base branch: master** and compare to your freshly pushed branch. Once base and HEAD are selected, you can preview your changes bellow. Click on the green button **Create pull request**.
 
 ##### 4. Pull and rebase the Pull Request
 *(to be written)*
