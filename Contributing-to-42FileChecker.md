@@ -23,7 +23,7 @@ Once changes are terminated and approved by me, make sure your branch is up to d
 ```bash
 git remote add jgigault https://github.com/jgigault/42FileChecker.git
 ```
-Then, get the latest changes from jgigault/42FileChecker and merge the **master** branch with your local branch:
+Then, get the latest changes from jgigault/42FileChecker (fetch) and merge the **master** branch with your local branch:
 ```bash
 git fetch jgigault
 git merge jgigault/master
