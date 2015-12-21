@@ -5,7 +5,13 @@ git clone https://github.com/YOUR-USERNAME/42FileChecker
 ```
 
 ##### 2. Commit and push
-Update code, commit changes and push them (You can create a branch if you prefer).
+Update code, commit changes and push them:
+```bash
+git add -N .       #make sure new files are taken into account during your review
+git add -p         #review your code, say yes (y) or (n) to keep changes for committing
+git commit -m      #give a title (first line) and more info on new lines to commit
+git push origin master
+```
 
 ##### 3. Make a Pull Request
 Go to your repository on Github and click on the green button **New pull request**. Let the default **base fork: jgigault/42FileChecker** and **base branch: master**, and compare to your freshly pushed branch. Once base and HEAD are both selected, you can preview your changes bellow. Click on the green button **Create pull request**.
