@@ -47,6 +47,10 @@
     - [Tip: Get inode of a file](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Check-the-basic-rules-of-a-makefile#tip4)
 * Bash sample code: forbidden functions test
 * [**Bash sample code: Memory leak test script**](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Memory-leak-test-script)
+    - [Sample code](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Memory-leak-test-script#code)
+    - [Execute a program in background and get its process ID](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Memory-leak-test-script#tip1)
+    - [Difference between kill -9 and kill -15](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Memory-leak-test-script#tip2)
+    - [Why using process ID instead of program name](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Memory-leak-test-script#tip3)
 * [**Bash sample code: Create a speed test**](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Create-a-speed-test)
     - [Sample code](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Create-a-speed-test#code)
     - [Tip: Redirect outputs of a command line](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Create-a-speed-test#tip1)
