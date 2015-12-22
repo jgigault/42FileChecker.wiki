@@ -10,7 +10,7 @@ function detect_memory_leaks
     # run the executable silently and send it to background using '&'
     ($PROG_PATH >/dev/null 2>&1) &
 
-    # get its process ID (PID)
+    # get its process ID with '$!' and save it in a variable PID
     local PID=$!
 
     # wait for 5 seconds to let the executable generating memory leak (or not)
@@ -24,9 +24,11 @@ function detect_memory_leaks
         return
     fi
 
-    # run the 'leaks' command with the PID,
-    # and save in a variable RESULT the line where total leaked bytes appears
+    # run the 'leaks' command with the process ID as argument,
+    # and save the outputted line where total leaked bytes appears
     local RESULT=$(leaks $PID 2>/dev/null | grep 'total leaked bytes')
+
+    # kill the executable, as we do not need it to be running anymore
     kill -9 $PID >/dev/null 2>&1
 
     # test if RESULT is empty
