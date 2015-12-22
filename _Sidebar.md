@@ -23,5 +23,5 @@
 * Static var test
 * [**Check the basic rules of a makefile**](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Check-the-basic-rules-of-a-makefile)
 * Forbidden functions test
-* Leaks test
+* [**Memory leak test script**](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Memory-leak-test-script)
 * [**Create a speed test**](https://github.com/jgigault/42FileChecker/wiki/Bash-sample-code:-Create-a-speed-test)
