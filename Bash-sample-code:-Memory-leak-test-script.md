@@ -4,7 +4,7 @@ This is how to make a simple bash script that detects memory leak -- memory that
 
 ***
 
-### Sample Code
+### <a name="code"></a>Sample Code
 
 ```bash
 function detect_memory_leaks
@@ -59,15 +59,15 @@ detect_memory_leaks "./ft_ls -R /Users"
 
 ***
 
-##### Execute a program in background and get its process ID
+##### <a name="tip1"></a>Execute a program in background and get its process ID
 *(to be written)*
 
 ***
 
-##### Difference between kill -9 and kill -15
+##### <a name="tip2"></a>Difference between kill -9 and kill -15
 *(to be written)*
 
 ***
 
-##### Why using process ID instead of program name
+##### <a name="tip3"></a>Why using process ID instead of program name
 *(to be written)*
