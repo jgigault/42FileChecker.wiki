@@ -2,6 +2,10 @@ This is how to make a simple bash script that detects memory leak -- memory that
 
 **Requirement:** The program from which you want to detect memory leak need to be running at least **15 consecutive seconds**, enough time for it to generate memory leak (or not) and to let the bash script making its job at the same time.
 
+***
+
+### Sample Code
+
 ```bash
 function detect_memory_leaks
 {
@@ -51,15 +55,19 @@ detect_memory_leaks "./ft_ls -R /Users"
 
 ***
 
-## Tips
+### Tips
 
 ***
 
-#### Execute a program in background and get its process ID
+##### Execute a program in background and get its process ID
 *(to be written)*
 
-#### Difference between kill -9 and kill -15
+***
+
+##### Difference between kill -9 and kill -15
 *(to be written)*
 
-#### Why using process ID instead of program name
+***
+
+##### Why using process ID instead of program name
 *(to be written)*
