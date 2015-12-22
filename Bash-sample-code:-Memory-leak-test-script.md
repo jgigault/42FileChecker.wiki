@@ -28,6 +28,8 @@ function detect_memory_leaks
     # and save the outputted line where total leaked bytes appears
     local RESULT=$(leaks $PID 2>/dev/null | grep 'total leaked bytes')
 
+    # note: the user may be asked for his administrator password
+
     # kill the executable, as we do not need it to be running anymore
     kill -9 $PID >/dev/null 2>&1
 
