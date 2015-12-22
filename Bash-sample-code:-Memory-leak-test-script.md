@@ -7,23 +7,34 @@ function detect_memory_leaks
 {
     local PROG_PATH=$1       # 1st argument: The path to the executable to test
 
+    # run the executable silently and send it to background using '&'
     ($PROG_PATH >/dev/null 2>&1) &
+
+    # get its process ID (PID)
     local PID=$!
 
+    # wait for 5 seconds to let the executable generating memory leak (or not)
     sleep 5
+
+    # check if the process is still running in background
+    # if not, we cannot detect memory leak and we must stop the test
     if [ -z "$(ps a | awk -v PID=$PID '$1 == PID {print}')" ]
     then
         echo "An error occurred: The program has terminated too quickly"
         return
     fi
 
+    # run the 'leaks' command with the PID,
+    # and save in a variable RESULT the line where total leaked bytes appears
     local RESULT=$(leaks $PID 2>/dev/null | grep 'total leaked bytes')
     kill -9 $PID >/dev/null 2>&1
 
+    # if RESULT is empty, that means the command 'leaks' has failed
     if [ -z "$RESULT" ]
     then
         echo "An error occurred: Unable to detect memory leak"
     else
+        # display the total leaked bytes
         echo $RESULT
     fi
 }
