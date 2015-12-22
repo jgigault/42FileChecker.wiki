@@ -29,6 +29,8 @@ function detect_memory_leaks
     local RESULT=$(leaks $PID 2>/dev/null | grep 'total leaked bytes')
 
     # note: the user may be asked for his administrator password
+    # that's why we need the executable to be running 15 seconds at least
+    # letting the user entering his password if necessary
 
     # kill the executable, as we do not need it to be running anymore
     kill -9 $PID >/dev/null 2>&1
