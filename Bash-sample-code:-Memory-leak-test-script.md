@@ -48,3 +48,18 @@ function detect_memory_leaks
 
 detect_memory_leaks "./ft_ls -R /Users"
 ```
+
+***
+
+## Tips
+
+***
+
+#### Execute a program in background and get its process ID
+*(to be written)*
+
+#### Difference between kill -9 and kill -15
+*(to be written)*
+
+#### Why using process ID instead of program name
+*(to be written)*
