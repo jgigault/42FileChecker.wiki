@@ -1,4 +1,4 @@
-This is how to make a simple bash script that detects memory leak -- memory that the application has allocated, but has been lost and cannot be freed -- only using a shell prompt and any debugger tool that requires installation.
+This is how to make a simple bash script that detects memory leak -- memory that the application has allocated, but has been lost and cannot be freed -- using any debugger tool that requires installation.
 
 **Requirement:** The program from which you want to detect memory leak need to be running at least **15 consecutive seconds**, enough time for it to generate memory leak (or not) and to let the bash script making its job at the same time.
 
