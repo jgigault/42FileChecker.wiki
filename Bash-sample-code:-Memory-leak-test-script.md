@@ -29,12 +29,13 @@ function detect_memory_leaks
     local RESULT=$(leaks $PID 2>/dev/null | grep 'total leaked bytes')
     kill -9 $PID >/dev/null 2>&1
 
-    # if RESULT is empty, that means the command 'leaks' has failed
+    # test if RESULT is empty
     if [ -z "$RESULT" ]
     then
+        # if yes, that means the command 'leaks' has failed
         echo "An error occurred: Unable to detect memory leak"
     else
-        # display the total leaked bytes
+        # otherwise, display the total leaked bytes
         echo $RESULT
     fi
 }
