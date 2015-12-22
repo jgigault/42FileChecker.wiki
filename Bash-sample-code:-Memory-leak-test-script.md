@@ -17,7 +17,7 @@ function detect_memory_leaks
         return
     fi
 
-    local RESULT=$(leaks --nocontext --nostacks $PID 2>/dev/null | grep 'total leaked bytes')
+    local RESULT=$(leaks $PID 2>/dev/null | grep 'total leaked bytes')
     kill -9 $PID >/dev/null 2>&1
 
     if [ -z "$RESULT" ]
