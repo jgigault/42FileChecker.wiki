@@ -122,7 +122,7 @@ declare MY_NAME
 MY_NAME=`uname`   # using backticks
 MY_NAME=$(uname)  # using command substitution
 
-echo $MY_NAME
+echo "My name is $MY_NAME"
 ```
 
 As you can read on this wiki post [**Why is $(...) preferred over \`...\` (backticks)?**](http://mywiki.wooledge.org/BashFAQ/082), you would prefer to use the clearest command substitution syntax, especially with nesting command substitutions like bellow:
