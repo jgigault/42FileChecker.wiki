@@ -114,7 +114,7 @@ echo "Number of lines: $TOTAL"
 
 ##### <a name="tip3"></a>Execute a command and store the result in a variable
 
-You can set the content of a variable as a command to run, by surrounding the command with **backticks** `\``, which is the legacy syntax for oldest shells, or by using the **command substitution** syntax `$(...)`.
+You can set the content of a variable as a command to run, by surrounding the command with **backticks** ` \` `, which is the legacy syntax for oldest shells, or by using the **command substitution** syntax `$(...)`.
 
 ```bash
 declare MY_NAME
