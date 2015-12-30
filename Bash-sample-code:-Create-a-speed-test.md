@@ -112,15 +112,24 @@ echo "Number of lines: $TOTAL"
 
 ***
 
-##### <a name="tip3"></a>Execute a command and save the result in a variable
+##### <a name="tip3"></a>Execute a command and store the result in a variable
+
+You can set the content of a variable as a command to run, by surrounding the command with **backticks** `\``, which is the legacy syntax for oldest shells, or by using the **command substitution** syntax `$(...)`.
 
 ```bash
-function print_something
-{
-    printf "%s" "$1"
-}
+declare MY_NAME
 
-declare RETURN
-RETURN=$(print_something "This is an argument")
-RETURN=`print_something "This is an argument"`
+MY_NAME=`uname`   # using backticks
+MY_NAME=$(uname)  # using command substitution
+
+echo $MY_NAME
+```
+
+As you can read on this wiki post [**Why is $(...) preferred over \`...\` (backticks)?**](http://mywiki.wooledge.org/BashFAQ/082), you would prefer to use the clearest command substitution syntax, especially with nesting command substitutions like bellow:
+
+```bash
+declare SEARCH_RESULTS
+
+SEARCH_RESULTS=`grep "\`uname\`" "./libft.h"`
+SEARCH_RESULTS=$(grep "$(uname)" "./libft.h")
 ```
