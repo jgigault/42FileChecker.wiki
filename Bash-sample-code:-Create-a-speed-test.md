@@ -131,5 +131,5 @@ As you can read on this wiki post [**Why is $(...) preferred over \`...\` (backt
 declare SEARCH_RESULTS
 
 SEARCH_RESULTS=`grep "\`uname\`" "./libft.h"`
-SEARCH_RESULTS=$(grep "$(uname)" "./libft.h")
+SEARCH_RESULTS=$(grep "$(uname)" "./libft.h")  # clearest way
 ```
