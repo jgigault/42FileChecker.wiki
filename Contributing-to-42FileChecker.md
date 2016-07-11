@@ -84,7 +84,7 @@ bug fix: segfault on libft
 
 that commit fixes a bad behavior in libft resulting in a segfault
 ```
-Again, save and quit the editor, and let git rebasing! When everything is OK, you get a success message:
+Again, save and quit the editor. When everything is OK, you get a success message:
 ```
 Successfully rebased and updated refs/heads/patch-1.
 ```
