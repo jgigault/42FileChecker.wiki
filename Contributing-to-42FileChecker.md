@@ -3,7 +3,9 @@ If you want to fix or to improve the 42FileChecker, follow the guide lines bello
 ##### 1. Fork and clone
 Fork the repository with your account by clicking on the button **Fork** in the top-right corner of the page. Then, clone your freshly forked repository to your machine:
 ```bash
-git clone https://github.com/YOUR-USERNAME/42FileChecker
+git clone https://github.com/YOUR-USERNAME/42FileChecker  #https
+#or
+git clone git@github.com:YOUR-USERNAME/42FileChecker      #ssl
 ```
 
 ##### 2. Create a branch
