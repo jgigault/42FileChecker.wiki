@@ -14,7 +14,7 @@ Create a new branch from master (e.g. named `bugfix--segfault-libft`) to avoid t
 git checkout -b bugfix--segfault-libft
 ```
 
-##### 2. Commit and push
+##### 3. Commit and push
 Update code, make a review code, commit changes and push them:
 ```bash
 git add -N .     #make sure new files are taken into account during your review
@@ -23,12 +23,12 @@ git commit -v    #commit with a title (first line) and more info on new lines
 git push origin HEAD:bugfix--segfault-libft
 ```
 
-##### 3. Make a Pull Request
+##### 4. Make a Pull Request
 Go to your repository on Github and click on the green button **New pull request**. Let the default **base fork: jgigault/42FileChecker** and **base branch: bugfix--segfault-libft**, and compare to your freshly pushed branch. Once base and HEAD are both selected, you can preview your changes bellow. Click on the green button **Create pull request**.
 
 A Pull Request allows us to discuss about your changes and to improve them together. You can still commit and push new changes, that will appear in the same Pull Request. You also can [add me as contributor](https://help.github.com/articles/adding-collaborators-to-a-personal-repository/) to your repository to allow me push to your branch.
 
-##### 4. Pull and rebase the Pull Request
+##### 5. Pull and rebase the Pull Request
 Once changes are terminated and approved by me, make sure your branch is up to date. Add the original remote repository (choose a name for it, e.g.: **jgigault**):
 ```bash
 git remote add jgigault https://github.com/jgigault/42FileChecker.git
