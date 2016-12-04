@@ -1,0 +1,1 @@
+This page references the known issues and bugs to 42FileChecker
